@@ -18,4 +18,7 @@ créer le fichier .env avec le mot de passe root DB... puis lancer le build + ru
 
 `docker-compose run -d`
 
+# 'Ouvrir' un container pour jouer dedans:
+
+`docker exec -it {{container name}} /bin/bash`
 
