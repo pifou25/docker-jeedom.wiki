@@ -14,8 +14,8 @@ démarrer une instance de l'image
 
 `git clone https://github.com/pifou25/docker-jeedom.git`
 
-puis le build:
+créer le fichier .env avec le mot de passe root DB... puis lancer le build + run docker en mode detach:
 
-`docker-compose ...`
+`docker-compose run -d`
 
 
