@@ -6,4 +6,6 @@ L'image est enregistrée sur le docker hub:
 
 lister l'image docker:
 
-`docker image ls`
+`docker image ls` ou `docker images` c'est pareil
+
+démarrer une instance de l'image
