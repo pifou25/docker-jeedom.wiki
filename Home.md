@@ -22,3 +22,6 @@ créer le fichier .env avec le mot de passe root DB... puis lancer le build + ru
 
 `docker exec -it {{container name}} /bin/bash`
 
+# Re-build container après avoir modifié Dockerfile
+
+`docker-compose up -d --build`
