@@ -14,11 +14,17 @@ démarrer une instance de l'image
 
 `git clone https://github.com/pifou25/docker-jeedom.git`
 
-créer le fichier .env avec le mot de passe root DB... puis lancer le build + run docker en mode detach:
+se placer dans le répertoire créé, créer le fichier .env avec le mot de passe root DB sur le modèle de .env.default ... puis lancer le build + run docker en mode detach:
 
 `docker-compose run -d`
 
-# 'Ouvrir' un container pour jouer dedans:
+Ceci build et démarre 3 containers qui ont pour nom: jeedom db et adminer
+
+# Inpsecter un container
+
+`docker inspect {{contaier name}}
+
+# 'Entrer' un container pour jouer dedans:
 
 `docker exec -it {{container name}} /bin/bash`
 
