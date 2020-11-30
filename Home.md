@@ -36,3 +36,7 @@ Ceci build et démarre 3 containers qui ont pour nom: jeedom db et adminer
 
 [docker hub container](https://github.com/docker-library/docs/blob/master/php/README.md#supported-tags-and-respective-dockerfile-links) et 
 [readme sur github](https://github.com/docker-library/docs/blob/master/php/README.md#supported-tags-and-respective-dockerfile-links)
+
+Configure mariadb env with variables:
+
+https://hub.docker.com/r/linuxserver/mariadb
