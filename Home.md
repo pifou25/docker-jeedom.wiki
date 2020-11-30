@@ -31,3 +31,8 @@ Ceci build et démarre 3 containers qui ont pour nom: jeedom db et adminer
 # Re-build container après avoir modifié Dockerfile
 
 `docker-compose up -d --build`
+
+### Liens utiles
+
+Le container php https://hub.docker.com/_/php
+
