@@ -34,5 +34,5 @@ Ceci build et démarre 3 containers qui ont pour nom: jeedom db et adminer
 
 ### Liens utiles
 
-Le container php https://hub.docker.com/_/php [docker hub container](https://github.com/docker-library/docs/blob/master/php/README.md#supported-tags-and-respective-dockerfile-links)
+[docker hub container](https://github.com/docker-library/docs/blob/master/php/README.md#supported-tags-and-respective-dockerfile-links) et 
 [readme sur github](https://github.com/docker-library/docs/blob/master/php/README.md#supported-tags-and-respective-dockerfile-links)
