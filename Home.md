@@ -40,3 +40,4 @@ Ceci build et démarre 3 containers qui ont pour nom: jeedom db et adminer
 Configure mariadb env with variables:
 
 https://hub.docker.com/r/linuxserver/mariadb
+[Docker Compose](https://docs.docker.com/compose/reference/down/) [Dockerfile](https://docs.docker.com/engine/reference/builder/) and so on...
