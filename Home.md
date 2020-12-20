@@ -1,18 +1,14 @@
-# Download docker image from Docker Hub ?
-
-L'image est enregistrée sur le docker hub:
-
-`docker pull pifou25/jeedom`
-
-lister l'image docker:
-
-`docker image ls` ou `docker images` c'est pareil
-
-démarrer une instance de l'image
-
 # Git et Build image from Scratch ?
 
+## cloner la configuration Docker
+
 `git clone https://github.com/pifou25/docker-jeedom.git`
+
+La version par défaut est jeedom v4.0 sur buster. Choisir une image en v4.1 avec la branche beta:
+
+`git clone https://github.com/pifou25/docker-jeedom.git -b beta`
+
+## Lancer le build de l'image + run
 
 se placer dans le répertoire créé, créer le fichier .env avec le mot de passe root DB sur le modèle de .env.default ... puis lancer le build + run docker en mode detach:
 
@@ -20,15 +16,25 @@ se placer dans le répertoire créé, créer le fichier .env avec le mot de pass
 
 Ceci build et démarre 3 containers qui ont pour nom: jeedom db et adminer
 
-# Inpsecter un container
+Se connecter sur le port 80 pour avoir la mire de Jeedom, qui demande la configuration du serveur Mysql: remplacer `localhost` par `db` qui est le nom du container mysql, et mettre le mot de passe root du fichier .env (par défaut: admin), pour finaliser l'installation de Jeedom.
 
-`docker inspect {{contaier name}}
+Lorsque l'installation est terminée, se connecter à Jeedom (admin / admin, modifier le mot de passe à la 1ère connexion, puis ensuite, se connecter également au market Jeedom, pour enfin accéder au Dashboard).
 
-# 'Entrer' un container pour jouer dedans:
+## Inpsecter un container
+
+`docker inspect {{contaier name}}` 
+
+Exemple : `docker inspect jeedom` ceci fourni une information intéressante qui est l'IP du container Jeedom, il faudra renseigner cette IP dans les paramètres réseau de Jeedom.
+
+## 'Entrer' dans un container pour jouer dedans:
+
+_On ne se connecte pas en ssh_ dans un container, à la place on exécute cette commande **docker**:
 
 `docker exec -it {{container name}} /bin/bash`
 
-# Re-build container après avoir modifié Dockerfile
+**ex**: `docker exec -it jeedom sh`
+
+## Re-build un container après avoir modifié Dockerfile
 
 `docker-compose up -d --build`
 
@@ -40,3 +46,15 @@ Ceci build et démarre 3 containers qui ont pour nom: jeedom db et adminer
 [Configure mariadb env with variables](https://hub.docker.com/r/linuxserver/mariadb)
 
 Reference [Docker Compose](https://docs.docker.com/compose/reference/down/) [Dockerfile](https://docs.docker.com/engine/reference/builder/) and so on...
+
+# Download docker image from Docker Hub ?
+
+L'image est enregistrée sur le docker hub elle n'est plus à jour :
+
+`docker pull pifou25/jeedom`
+
+lister l'image docker:
+
+`docker image ls` ou `docker images` c'est pareil
+
+démarrer une instance de l'image avec docker run ...
