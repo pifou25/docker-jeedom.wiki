@@ -58,3 +58,7 @@ lister l'image docker:
 `docker image ls` ou `docker images` c'est pareil
 
 démarrer une instance de l'image avec docker run ...
+
+Démarrer l'image officielle après l'avoir téléchargé, avec le nom / hosname / port de publication:
+
+`$ docker run --name jeedom --hostname jeedom --detach --publish 80:80 jeedom/jeedom`
