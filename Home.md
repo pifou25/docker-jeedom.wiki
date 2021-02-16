@@ -38,6 +38,10 @@ _On ne se connecte pas en ssh_ dans un container, à la place on exécute cette 
 
 `docker-compose up -d --build`
 
+stop & remove, puis (re)build and start :
+
+`docker-compose down && docker-compose up -d --build`
+
 ### Liens utiles
 
 [docker hub container](https://github.com/docker-library/docs/blob/master/php/README.md#supported-tags-and-respective-dockerfile-links) et 
