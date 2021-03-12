@@ -51,6 +51,8 @@ stop & remove, puis (re)build and start :
 
 Reference [Docker Compose](https://docs.docker.com/compose/reference/down/) [Dockerfile](https://docs.docker.com/engine/reference/builder/) and so on...
 
+[Supervisor](http://supervisord.org/) - [nginx](https://nginx.org/en/docs/http/server_names.html)
+
 # Download docker image from Docker Hub ?
 
 L'image est enregistrée sur le docker hub elle n'est plus à jour :
