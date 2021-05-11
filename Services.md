@@ -15,7 +15,7 @@ Facultatif, cet outil permet d'administrer la base de données. Jeedom contient 
 
 ## MQTT
 
-un serveur - broker - de messages MQTT
+Eclipse-Mosquito, un serveur - broker - de messages MQTT
 
 ## zwaveJsMqtt
 
@@ -29,11 +29,11 @@ Outil graphique de gestion des images et containers Docker
 
 Nécessaire si l'on choisit l'option PHP-FPM, le serveur Nginx reçoit les requêtes et les re-route selon des règles. C'est un serveur proxy.
 
-## Offelia
+## Ofelia - Scheduler
 
 Cette image permet de programmer des tâches, comme cron. Remplace le cron dans les images, il permet de déclencher des tâches dans les autres containers actifs.
 
-## Git
+## Git - Installing
 
 Cette image est utile à l'installation pour télécharger via git (clone) des projets sur l'hôte Docker, via un volume partagé. Il se lance, télécharge l'application puis s'arrête.
 
