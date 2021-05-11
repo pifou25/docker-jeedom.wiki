@@ -24,3 +24,19 @@ Le projet qui écoute le protocole ZWave et convertit les messages zwave dans le
 ## Portainer
 
 Outil graphique de gestion des images et containers Docker
+
+## Nginx
+
+Nécessaire si l'on choisit l'option PHP-FPM, le serveur Nginx reçoit les requêtes et les re-route selon des règles. C'est un serveur proxy.
+
+## Offelia
+
+Cette image permet de programmer des tâches, comme cron. Remplace le cron dans les images, il permet de déclencher des tâches dans les autres containers actifs.
+
+## Git
+
+Cette image est utile à l'installation pour télécharger via git (clone) des projets sur l'hôte Docker, via un volume partagé. Il se lance, télécharge l'application puis s'arrête.
+
+## Certbot
+
+Cette image contient le script nécessaire pour générer / renouveler des certificats SSL. Un certain paramétrage est nécessaire (nom de domaine, email, clé et méthode d'authentification au fournisseur DSN)
