@@ -14,6 +14,8 @@ docker run --rm -ti -v $PWD:/app composer install
 ```
 
 ## Lancer php-apache sur mon projet
+
+j'utilise toujours le répertoire courant $PWD comme source du projet, et je dirige le port 80 du container vers le 8080 de l'hôte
 ```
-docker run --rm -ti -v $PWD:/var/www/html php:7.3-apache-buster
+docker run --rm -ti -v $PWD:/var/www/html -p 8080:80 php:7.3-apache-buster
 ```
