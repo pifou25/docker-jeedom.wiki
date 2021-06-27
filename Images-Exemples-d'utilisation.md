@@ -15,7 +15,15 @@ docker run --rm -ti -v $PWD:/app composer install
 
 ## Lancer php-apache sur mon projet
 
-j'utilise toujours le répertoire courant $PWD comme source du projet, et je dirige le port 80 du container vers le 8080 de l'hôte
+j'utilise toujours le répertoire courant $PWD comme source du projet, et je dirige le port 80 du container vers le 8080 de l'hôte. Voir l'aide sur [la page officielle de l'image php](https://hub.docker.com/_/php)
 ```
 docker run --rm -ti -v $PWD:/var/www/html -p 8080:80 php:7.3-apache-buster
+```
+Pour Jeedom il faudra faire un fichier Dockerfile spécifique pour ajouter des extensions php nécessaires, puis builder et lancer la commande docker run sur cette nouvelle image.
+
+## Mariadb la base de données
+
+Voir [l'image officielle](https://hub.docker.com/_/mariadb) ou bien [la version de 'linuxserver' pour RPI](https://hub.docker.com/r/linuxserver/mariadb)
+```
+docker run -p 127.0.0.1:3306:3306  --name some-mariadb -e MARIADB_ROOT_PASSWORD=my-secret-pw -d mariadb:tag
 ```
