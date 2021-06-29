@@ -1,0 +1,35 @@
+# Apache
+
+Cas simple db + Jeedom all-in-one géré par `supervisor` qui lance apache + cron
+
+inclus `composer` pour la gestion des dépendances PHP
+
+inclu également le container adminer (commun à toutes les branches)
+
+# Master
+
+docker-compose complet pour 9 containers :
+* `installing` ; git clone pour avoir le projet sur l'host
+* `Jeedom` : base `PHP-FPM` + toutes les extensions PHP nécessaires
+* le scheduler : container pour remplacer le cron, exécute des actions planifiées dans d'autres containers 
+* `nginx` : le serveur HTML + proxy pour PHP-FPM
+* db
+* adminer
+* `portainer` : gestion graphique des containers docker
+* `zwavejs2mqtt` : pour les objets zwave
+* `mqtt` : serveur (broker) MQTT dédié
+
+# Beta
+
+Mix des 2 précédentes:
+* Jeedom sur apache + supervisord
+* db
+* adminer
+* MQTT
+* ZWavejs2Mqtt
+* node-red
+* pas de installing ni nginx ni scheduler
+
+# Traefik
+
+Traefik est un reverse-proxy, permettant de gérer des noms de domaines et les certificats SSL (https) mais ne permet pas d'agir directement avec PHP-FPM, il faut donc conserver soit apache pour jeedom soit un autre nginx + php-fpm.
