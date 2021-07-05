@@ -1,0 +1,5 @@
+### [Docker Jeedom Wiki](https://github.com/pifou25/docker-jeedom/wiki)
+### [Jeedom PhpDoc](https://pifou25.github.io/jeedom-core/index.html)
+### [LgThinq Plugin](https://github.com/pifou25/jeedom-lgthinq-plugin/wiki)
+### [Wideq Project](https://github.com/pifou25/wideq)
+### [wideq doc](https://pifou25.github.io/wideq/)
