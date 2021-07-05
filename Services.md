@@ -4,10 +4,11 @@
 
 Il s'agit d'une base buster avec php et - soit apache en tant que serveur HTTP, soit seulement le demon PHP-FPM pour mettre derrière un serveur proxy nginx.
 cette image ne contient pas forcément le code applicatif php jeedom, celui-ci était dans un volume partagé et donc présent sur l'hôte de Docker.
+[Jeedom](https://jeedom.com/fr/) [Community / Docker](https://community.jeedom.com/c/materiel-jeedom-hardware/docker/81)
 
 ## db - MariaDB
 
-La base de données SQL du projet. Cette image persiste ses bases dans un répertoire partagé de l'hôte /data
+La base de données SQL du projet. Cette image persiste ses bases dans un répertoire partagé de l'hôte /data. [docker](https://hub.docker.com/_/mariadb)
 
 ## adminer
 
@@ -15,23 +16,23 @@ Facultatif, cet outil permet d'administrer la base de données. Jeedom contient 
 
 ## MQTT
 
-Eclipse-Mosquito, un serveur - broker - de messages MQTT
+Eclipse-Mosquitto, un serveur - broker - de messages MQTT. [docker](https://hub.docker.com/_/eclipse-mosquitto) [mosquitto.org](http://mosquitto.org/)
 
 ## zwaveJsMqtt
 
-Le projet qui écoute le protocole ZWave et convertit les messages zwave dans le serveur MQTT et réciproquement
+Le projet qui écoute le protocole ZWave et convertit les messages zwave dans le serveur MQTT et réciproquement. [docker](https://hub.docker.com/r/zwavejs/zwavejs2mqtt) [github](https://github.com/zwave-js/zwavejs2mqtt) [z-wave](https://www.z-wave.com/)
 
 ## Portainer
 
-Outil graphique de gestion des images et containers Docker
+Outil graphique de gestion des images et containers Docker. [Portainer CE (Community Edition)](https://www.portainer.io/products/community-edition)
 
 ## Nginx
 
-Nécessaire si l'on choisit l'option PHP-FPM, le serveur Nginx reçoit les requêtes et les re-route selon des règles. C'est un serveur proxy.
+Nécessaire si l'on choisit l'option PHP-FPM, le serveur Nginx reçoit les requêtes et les redirige selon des règles. C'est un serveur proxy, il se configure via le fichier `nginx.conf` avec une syntaxe vaguement json. [Guide Nginx Débutant](http://nginx.org/en/docs/beginners_guide.html)
 
 ## Ofelia - Scheduler
 
-Cette image permet de programmer des tâches, comme cron. Remplace le cron dans les images, il permet de déclencher des tâches dans les autres containers actifs.
+Cette image permet de programmer des tâches, comme cron. Remplace le cron dans les images, il permet de déclencher des tâches dans les autres containers actifs. [Github ofelia](https://github.com/mcuadros/ofelia)
 
 ## Git - Installing
 
@@ -39,4 +40,8 @@ Cette image est utile à l'installation pour télécharger via git (clone) des p
 
 ## Certbot
 
-Cette image contient le script nécessaire pour générer / renouveler des certificats SSL. Un certain paramétrage est nécessaire (nom de domaine, email, clé et méthode d'authentification au fournisseur DSN)
+Cette image contient le script nécessaire pour générer / renouveler des certificats SSL. Un certain paramétrage est nécessaire (nom de domaine, email, clé et méthode d'authentification au fournisseur DSN). [Certbot OVH challenge](https://certbot-dns-ovh.readthedocs.io/en/stable/)
+
+## Traefik
+
+[Un proxy pour docker](https://doc.traefik.io/traefik/providers/docker/), est capable de gérer des noms de domaines / sous-domaines via de simples labels ajouté sur les autres containers. Il est donc le point d'entrée HTTP et / ou HTTPS et redirige les requêtes vers les autres containers. Il peut également gérer les certificats de sécurité.
