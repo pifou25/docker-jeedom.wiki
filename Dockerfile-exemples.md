@@ -27,5 +27,10 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
-CMD [ "python", "./your-daemon-or-script.py" ]
+CMD [ "python", "./example.py" ]
+```
+2e étape: build image et run :
+```
+$ docker build -t wideq-app .
+$ docker run -it --rm --name wideq-app wideq-app
 ```
