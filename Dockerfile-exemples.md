@@ -32,5 +32,5 @@ CMD [ "python", "./example.py" ]
 2e étape: build image et run :
 ```
 $ docker build -t wideq-app .
-$ docker run -it --rm --name wideq-app wideq-app
+$ docker run -it --rm --name wideq-app -v $PWD:/usr/src/app wideq-app
 ```
