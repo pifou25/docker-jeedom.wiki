@@ -27,3 +27,11 @@ Voir [l'image officielle](https://hub.docker.com/_/mariadb) ou bien [la version 
 ```
 docker run -p 127.0.0.1:3306:3306  --name some-mariadb -e MARIADB_ROOT_PASSWORD=my-secret-pw -d mariadb:tag
 ```
+
+## Domoticz
+
+```
+docker run -d -p 8080:8080 -p 8443:443 -v /userdata:/opt/domoticz/userdata -e TZ=Europe/Paris --name=domoticz domoticz/domoticz
+```
+Ajouter les devices identifiés via `lsusb` avec l'argument: `--device=<device_id>`
+
