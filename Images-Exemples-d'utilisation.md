@@ -28,6 +28,18 @@ Voir [l'image officielle](https://hub.docker.com/_/mariadb) ou bien [la version 
 docker run -p 127.0.0.1:3306:3306  --name some-mariadb -e MARIADB_ROOT_PASSWORD=my-secret-pw -d mariadb:tag
 ```
 
+## Traduire les textes Jeedom
+
+Utilisation du script python [traduitjdm](https://ktn001.github.io/traduitjdm/) pour traduire les textes php et js et créer un fichier de langues au format json / jeedom :
+
+```
+git clone https://github.com/jeedom/core.git jeedom
+git clone https://github.com/pifou25/jeedom-lgthinq-plugin.git -b dev jeedom/plugins/lgthinq
+git clone https://github.com/ktn001/traduitjdm.git
+
+docker run --rm -ti -v $PWD/jeedom:/var/www/html -v $PWD/traduitjdm:/app -w /app/bin --name traduitjdm python:3 python traduitjdm lgthinq
+```
+
 ## Domoticz
 
 ```
