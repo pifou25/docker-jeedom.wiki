@@ -34,6 +34,10 @@ https://sonarcloud.io/dashboard?id=pifou25_jeedom-lgthinq-plugin
 
 https://www.codefactor.io/repository/github/pifou25/jeedom-lgthinq-plugin
 
-## GitGuardians
+## [GitGuardians](https://gitguardian.com)
 
 looks for security fails in the github repo.
+
+## [Gitlab](https://gitlab.com/)
+
+Online tool for community, create and manage issues and co-working.
