@@ -19,6 +19,10 @@ docker-compose complet pour 9 containers :
 * `zwavejs2mqtt` : pour les objets zwave
 * `mqtt` : serveur (broker) MQTT dédié
 
+# Bullseye
+
+comme Master (9 containers) mais utilise la version Debian 11 Bullseye + php7.4 pour le container Jeedom.
+
 # Beta
 
 Mix des 2 précédentes:
