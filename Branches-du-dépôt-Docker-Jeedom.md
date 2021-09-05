@@ -36,4 +36,4 @@ Mix des 2 précédentes:
 
 # Traefik
 
-Traefik est un reverse-proxy, permettant de gérer des noms de domaines et les certificats SSL (https) mais ne permet pas d'agir directement avec PHP-FPM, il faut donc conserver soit apache pour jeedom soit un autre nginx + php-fpm.
+Traefik est un reverse-proxy, permettant de gérer des noms de domaines et les certificats SSL (https) mais ne permet pas d'agir directement avec PHP-FPM, il faut donc conserver soit apache pour jeedom soit un autre nginx + php-fpm. [doc Traefik pour Docker](https://doc.traefik.io/traefik/v2.5/providers/docker/)
