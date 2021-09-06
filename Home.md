@@ -53,6 +53,8 @@ Reference [Docker Compose](https://docs.docker.com/compose/reference/down/) [Doc
 
 [Supervisor](http://supervisord.org/) - [nginx](https://nginx.org/en/docs/http/server_names.html)
 
+[Traefik Pour Docker](https://doc.traefik.io/traefik/providers/docker/) et en particulier [ACME Challenge OVH](https://doc.traefik.io/traefik/user-guides/docker-compose/acme-dns/#setup)
+
 # Download docker image from Docker Hub ?
 
 L'image est enregistrée sur le docker hub elle n'est plus à jour :
