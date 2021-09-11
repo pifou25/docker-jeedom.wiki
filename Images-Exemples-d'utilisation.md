@@ -49,4 +49,6 @@ Ajouter les devices identifiés via `lsusb` avec l'argument: `--device=<device_i
 
 ## Home-Assistant
 
-```docker run -d --name homeassistant --privileged --restart=unless-stopped -e TZ=Europe/Paris -v /homeassistant:/config --network=host homeassistant/home-assistant```
+```
+docker run -d --name homeassistant --privileged --restart=unless-stopped -e TZ=Europe/Paris -v /homeassistant:/config --network=host homeassistant/home-assistant
+```
