@@ -47,3 +47,6 @@ docker run -d -p 8080:8080 -p 8443:443 -v /userdata:/opt/domoticz/userdata -e TZ
 ```
 Ajouter les devices identifiés via `lsusb` avec l'argument: `--device=<device_id>` see https://hub.docker.com/r/domoticz/domoticz
 
+## Home-Assistant
+
+```docker run -d --name homeassistant --privileged --restart=unless-stopped -e TZ=Europe/Paris -v /homeassistant:/config --network=host homeassistant/home-assistant```
