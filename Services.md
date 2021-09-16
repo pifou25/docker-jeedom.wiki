@@ -12,7 +12,7 @@ La base de données SQL du projet. Cette image persiste ses bases dans un réper
 
 ## adminer
 
-Facultatif, cet outil permet d'administrer la base de données. Jeedom contient tout ce qu'il faut pour installer et gérer sa base de données, adminer n'est donc pas nécessaire. D'autres applications pourront néanmoins être installées et partager la même db (même service db)
+Facultatif, cet outil permet d'administrer la base de données. Jeedom contient tout ce qu'il faut pour installer et gérer sa base de données, adminer n'est donc pas nécessaire. D'autres applications pourront néanmoins être installées et partager la même db (même service db) (Voir aussi PhpMyAdmin)
 
 ## MQTT
 
@@ -32,7 +32,7 @@ Nécessaire si l'on choisit l'option PHP-FPM, le serveur Nginx reçoit les requ�
 
 ## Ofelia - Scheduler
 
-Cette image permet de programmer des tâches, comme cron. Remplace le cron dans les images, il permet de déclencher des tâches dans les autres containers actifs. [Github ofelia](https://github.com/mcuadros/ofelia)
+Cette image permet de programmer des tâches, comme cron. Remplace le cron dans les images, il permet de déclencher des tâches dans les autres containers actifs. [Github](https://github.com/mcuadros/ofelia) [Docker hub](https://hub.docker.com/r/mcuadros/ofelia). Image: `docker pull mcuadros/ofelia`
 
 ## Git - Installing
 
