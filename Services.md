@@ -45,3 +45,10 @@ Cette image contient le script nécessaire pour générer / renouveler des certi
 ## Traefik
 
 [Un proxy pour docker](https://doc.traefik.io/traefik/providers/docker/), est capable de gérer des noms de domaines / sous-domaines via de simples labels ajouté sur les autres containers. Il est donc le point d'entrée HTTP et / ou HTTPS et redirige les requêtes vers les autres containers. Il peut également gérer les certificats de sécurité. [[Docker](https://hub.docker.com/_/traefik)]
+
+## ELK - ElasticSearch Kibana Filebeat
+
+Combo gagnant pour récolter les logs de Docker (Filebeat), les indexer (Elasticsearch), et les visualiser (Kibana).
+
+https://www.sarulabs.com/post/5/2019-08-12/sending-docker-logs-to-elasticsearch-and-kibana-with-filebeat.html
+
