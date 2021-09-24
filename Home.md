@@ -42,7 +42,24 @@ stop & remove, puis (re)build and start :
 
 `docker-compose down && docker-compose up -d --build`
 
-### Liens utiles
+# Variables d'Environnement
+
+## Docker Compose
+
+[Compose accepte un fichier .env(https://docs.docker.com/compose/env-file/) contenant les variables à utiliser. Simple syntaxe: `KEY=value`
+
+Néanmoins, les variables d'environnement et / ou celles en ligne de commande sont prioritaires.
+
+## Docker
+
+[La substitution dans le fichier yml](https://docs.docker.com/compose/environment-variables/) de Docker-Compose se fait avec la syntaxe suivante: `${KEY}`. Pour un container, passer la variable d'environnement est encore plus simple:
+```
+web:
+  environment:
+    - KEY
+```
+
+## Liens utiles
 
 [docker hub container PHP supported tags](https://github.com/docker-library/docs/blob/master/php/README.md#supported-tags-and-respective-dockerfile-links) et 
 [readme sur github](https://github.com/docker-library/docs/blob/master/php/README.md#supported-tags-and-respective-dockerfile-links): supporte PHP jusqu'à 8.0 et 8.1, sur les Debian 10 (Buster) et 11 (Bullseye)
