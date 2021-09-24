@@ -46,7 +46,7 @@ stop & remove, puis (re)build and start :
 
 ## Docker Compose
 
-[Compose accepte un fichier .env(https://docs.docker.com/compose/env-file/) contenant les variables à utiliser. Simple syntaxe: `KEY=value`
+[Compose accepte un fichier .env](https://docs.docker.com/compose/env-file/) contenant les variables à utiliser. Simple syntaxe: `KEY=value`
 
 Néanmoins, les variables d'environnement et / ou celles en ligne de commande sont prioritaires.
 
