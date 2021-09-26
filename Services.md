@@ -46,6 +46,10 @@ Cette image contient le script nécessaire pour générer / renouveler des certi
 
 [Un proxy pour docker](https://doc.traefik.io/traefik/providers/docker/), est capable de gérer des noms de domaines / sous-domaines via de simples labels ajouté sur les autres containers. Il est donc le point d'entrée HTTP et / ou HTTPS et redirige les requêtes vers les autres containers. Il peut également gérer les certificats de sécurité. [[Docker](https://hub.docker.com/_/traefik)]
 
+## Nginx Proxy Manager
+
+Concurrent de Traefik, fait la même chose (proxy + certificat SSL) mais tout en ligne via l'UI, alors que Traefik fonctionne uniquement par paramétrage (ligne de commande ou fichiers de configuration). [[NPM Home page](https://nginxproxymanager.com/)] [[Docker](https://registry.hub.docker.com/r/jc21/nginx-proxy-manager)] [[Github](https://github.com/jc21/nginx-proxy-manager)]
+
 ## ELK - ElasticSearch Kibana Filebeat
 
 Combo gagnant pour récolter les logs de Docker (Filebeat), les indexer (Elasticsearch), et les visualiser (Kibana).
