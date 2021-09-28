@@ -34,3 +34,17 @@ CMD [ "python", "./example.py" ]
 $ docker build -t wideq-app .
 $ docker run -it --rm --name wideq-app -v $PWD:/usr/src/app wideq-app
 ```
+
+# PHP + XDebug
+
+[Ajouter l'extension XDebug qui va bien dans le Dockerfile](https://github.com/docker-library/docs/blob/master/php/README.md#pecl-extensions). Tester xdebug-3.0.4 et redis-5.3.4
+```
+RUN pecl install redis-5.1.1 \
+	&& pecl install xdebug-2.8.1 \
+	&& docker-php-ext-enable redis xdebug
+```
+@see https://matthewsetter.com/setup-step-debugging-php-xdebug3-docker/
+
+https://davescripts.com/debugging-php-code-with-vscode-and-xdebug-on-a-docker-container
+
+...
