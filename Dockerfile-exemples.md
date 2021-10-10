@@ -47,4 +47,6 @@ RUN pecl install redis-5.1.1 \
 
 https://davescripts.com/debugging-php-code-with-vscode-and-xdebug-on-a-docker-container
 
+https://baptiste.bouchereau.pro/fr/tutoriel/d%C3%A9bugger-une-application-php-dockeris%C3%A9e-avec-xdebug-et-vscode/
+
 ...
