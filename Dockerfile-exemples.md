@@ -49,4 +49,5 @@ https://davescripts.com/debugging-php-code-with-vscode-and-xdebug-on-a-docker-co
 
 https://baptiste.bouchereau.pro/fr/tutoriel/d%C3%A9bugger-une-application-php-dockeris%C3%A9e-avec-xdebug-et-vscode/
 
+Voir l'extention pour Chrome [Xdebug Helper](https://chrome.google.com/webstore/detail/xdebug-helper/eadndfjplgieldjbigjakmdgkmoaaaoc)
 ...
