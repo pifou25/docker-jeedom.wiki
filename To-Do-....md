@@ -12,3 +12,4 @@ Use set2net and socat to share USB device over network:
 
 https://community.openhab.org/t/share-z-wave-dongle-over-ip-usb-over-ip-using-ser2net-socat-guide/34895
 
+AngularJS Resources https://www.alexandria-library.co/ressources-angular/
