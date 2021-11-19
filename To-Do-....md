@@ -14,7 +14,7 @@ https://community.openhab.org/t/share-z-wave-dongle-over-ip-usb-over-ip-using-se
 
 AngularJS Resources https://www.alexandria-library.co/ressources-angular/
 
-improve z-wave nodes monitoring with some [`code` scenarios](https://nechry-automation.ch/2018/06/07/api-restful/)
+improve z-wave nodes monitoring with some [code scenarios](https://nechry-automation.ch/2018/06/07/api-restful/)
 
 Use phusion/baseimage for a 'all-in-one' Jeedom image with apache + php + mysql + cron + at + syslog + ...
 https://github.com/ByteInternet/baseimage-docker-buster or https://github.com/jgoerzen/docker-debian-base
