@@ -12,6 +12,10 @@ Use set2net and socat to share USB device over network:
 
 https://community.openhab.org/t/share-z-wave-dongle-over-ip-usb-over-ip-using-ser2net-socat-guide/34895
 
+Use UsbIP and SystemD to share USB device over network:
+
+https://community.jeedom.com/t/tuto-usb-deporte-par-ip-avec-usbip-et-systemd/54824
+
 AngularJS Resources https://www.alexandria-library.co/ressources-angular/
 
 improve z-wave nodes monitoring with some [code scenarios](https://nechry-automation.ch/2018/06/07/api-restful/)
