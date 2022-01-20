@@ -25,7 +25,7 @@ Pour Jeedom il faudra faire un fichier Dockerfile spécifique pour ajouter des e
 
 Voir [l'image officielle](https://hub.docker.com/_/mariadb) ou bien [la version de 'linuxserver' pour RPI](https://hub.docker.com/r/linuxserver/mariadb)
 ```
-docker run -p 127.0.0.1:3306:3306  --name mariadb -e MARIADB_ROOT_PASSWORD=admin -e MARIADB_DATABASE=jeedom -e MARIADB_USER=jeedom -e MARIADB_PASSWORD=jeedom -d mariadb
+docker run -d --network nginx_default  --name mariadb -e MARIADB_ROOT_PASSWORD=admin -e MARIADB_DATABASE=jeedom -e MARIADB_USER=jeedom -e MARIADB_PASSWORD=jeedom -d mariadb
 ```
 
 ## Traduire les textes Jeedom
