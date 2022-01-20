@@ -48,7 +48,8 @@ Cette image contient le script nécessaire pour générer / renouveler des certi
 
 ## Nginx Proxy Manager
 
-Concurrent de Traefik, fait la même chose (proxy + certificat SSL) mais tout en ligne via l'UI, alors que Traefik fonctionne uniquement par paramétrage (ligne de commande ou fichiers de configuration). [[NPM Home page](https://nginxproxymanager.com/)] [[Docker](https://registry.hub.docker.com/r/jc21/nginx-proxy-manager)] [[Github](https://github.com/jc21/nginx-proxy-manager)] [[Configurer PHP-FPM](https://github.com/jc21/nginx-proxy-manager/issues/58#issuecomment-822000582)]
+Concurrent de Traefik, fait la même chose (proxy + certificat SSL) mais tout en ligne via l'UI, alors que Traefik fonctionne uniquement par paramétrage (ligne de commande ou fichiers de configuration). (1ère connexion: Email:    admin@example.com
+Password: changeme) [[NPM Home page](https://nginxproxymanager.com/)] [[Docker](https://registry.hub.docker.com/r/jc21/nginx-proxy-manager)] [[Github](https://github.com/jc21/nginx-proxy-manager)] [[Configurer PHP-FPM](https://github.com/jc21/nginx-proxy-manager/issues/58#issuecomment-822000582)]
 
 ## ELK - ElasticSearch Kibana Filebeat
 
