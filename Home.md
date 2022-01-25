@@ -4,7 +4,7 @@
 
 `git clone https://github.com/pifou25/docker-jeedom.git`
 
-La version par défaut est jeedom v4.0 sur buster. Choisir une image en v4.1 avec la branche beta:
+La version par défaut est jeedom v4.1 sur buster. Choisir une image en v4.2 avec la branche beta:
 
 `git clone https://github.com/pifou25/docker-jeedom.git -b beta`
 
@@ -14,7 +14,7 @@ se placer dans le répertoire créé, créer le fichier .env avec le mot de pass
 
 `docker-compose run -d`
 
-Ceci build et démarre 3 containers qui ont pour nom: jeedom db et adminer
+Ceci build et démarre 3 containers qui ont pour nom: jeedom db et adminer (ou bien phpmyadmin)
 
 Se connecter sur le port 80 pour avoir la mire de Jeedom, qui demande la configuration du serveur Mysql: remplacer `localhost` par `db` qui est le nom du container mysql, et mettre le mot de passe root du fichier .env (par défaut: admin), pour finaliser l'installation de Jeedom.
 
@@ -56,7 +56,7 @@ Néanmoins, les variables d'environnement et / ou celles en ligne de commande so
 ```
 web:
   environment:
-    - KEY
+    - KEY: "value"
 ```
 
 ## Liens utiles
