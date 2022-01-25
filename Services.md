@@ -59,3 +59,10 @@ Combo gagnant de 3 containers pour récolter les logs de Docker (Filebeat), les 
 
 https://www.sarulabs.com/post/5/2019-08-12/sending-docker-logs-to-elasticsearch-and-kibana-with-filebeat.html
 
+# Yourls
+
+Shortener URL. gadget pour raccourcir les URL
+
+# Stack
+
+Un fichier docker-compose représente une "stack" donc un empilement de containers. Il n'est pas idéal d'en empiler trop: certes c'est pratique de pouvoir lancer toute la stack en une seule commande `docker-compose up -d` mais un tel couplage pose problème, pour le backup, pour arrêter / relancer une partie seulement de la stack...
