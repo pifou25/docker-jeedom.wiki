@@ -34,9 +34,11 @@ Nécessaire si l'on choisit l'option PHP-FPM, le serveur Nginx reçoit les requ�
 
 Cette image permet de programmer des tâches, comme cron. Remplace le cron dans les images, il permet de déclencher des tâches dans les autres containers actifs. [[Github](https://github.com/mcuadros/ofelia)] [[Docker hub](https://hub.docker.com/r/mcuadros/ofelia)] - Image: `docker pull mcuadros/ofelia`
 
+Remplacé par le fork [[ChadBurn](https://github.com/PremoWeb/chadburn)] qui fait pareil mais en mieux.
+
 ## Git - Installing
 
-Cette image est utile à l'installation pour télécharger via git (clone) des projets sur l'hôte Docker, via un volume partagé. Il se lance, télécharge l'application puis s'arrête.
+Cette image est utile à l'installation pour télécharger via git (clone) des projets sur l'hôte Docker, via un volume partagé. Il se lance, télécharge l'application puis s'arrête. (mais ne marche pas)
 
 ## Certbot
 
@@ -48,12 +50,12 @@ Cette image contient le script nécessaire pour générer / renouveler des certi
 
 ## Nginx Proxy Manager
 
-Concurrent de Traefik, fait la même chose (proxy + certificat SSL) mais tout en ligne via l'UI, alors que Traefik fonctionne uniquement par paramétrage (ligne de commande ou fichiers de configuration). (1ère connexion: Email:    admin@example.com
+Concurrent de Traefik, fait la même chose (reverse proxy + certificat SSL) mais tout en ligne via l'UI, alors que Traefik fonctionne uniquement par paramétrage (ligne de commande ou fichiers de configuration). (1ère connexion: Email:    admin@example.com
 Password: changeme) [[NPM Home page](https://nginxproxymanager.com/)] [[Docker](https://registry.hub.docker.com/r/jc21/nginx-proxy-manager)] [[Github](https://github.com/jc21/nginx-proxy-manager)] [[Configurer PHP-FPM](https://github.com/jc21/nginx-proxy-manager/issues/58#issuecomment-822000582)]
 
 ## ELK - ElasticSearch Kibana Filebeat
 
-Combo gagnant pour récolter les logs de Docker (Filebeat), les indexer (Elasticsearch), et les visualiser (Kibana).
+Combo gagnant de 3 containers pour récolter les logs de Docker (Filebeat), les indexer (Elasticsearch), et les visualiser (Kibana).
 
 https://www.sarulabs.com/post/5/2019-08-12/sending-docker-logs-to-elasticsearch-and-kibana-with-filebeat.html
 
