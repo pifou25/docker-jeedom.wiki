@@ -6,6 +6,10 @@ inclus `composer` pour la gestion des dépendances PHP
 
 inclu également le container adminer (commun à toutes les branches)
 
+# XDebug
+
+Idem Apache (Jeedom + DB + phpmyadmin) avec l'extension XDebug activée dans le container Jeedom, utile pour débuger avec un IDE compatible Visual Studio Code par exemple.
+
 # Master
 
 docker-compose complet pour 9 containers :
@@ -37,3 +41,8 @@ Mix des 2 précédentes:
 # Traefik
 
 Traefik est un reverse-proxy, permettant de gérer des noms de domaines et les certificats SSL (https) mais ne permet pas d'agir directement avec PHP-FPM, il faut donc conserver soit apache pour jeedom soit un autre nginx + php-fpm. [doc Traefik pour Docker](https://doc.traefik.io/traefik/v2.5/providers/docker/)
+
+# Nginx
+
+Concurrent de Traefik, cette branche l'a remplacé par Nginx Proxy Manager, un reverse-proxy configurable par une UI graphique très bien faite, qui gère également les certificats SSL.
+Le docker-compose contient donc NPM, Portainer-CE, MQTT, ZWave, Jeedom sur Apache, une BDD (MariaDB), un cron dédié dans son propre container... 
