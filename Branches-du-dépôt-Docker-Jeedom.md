@@ -4,45 +4,39 @@ Cas simple db + Jeedom all-in-one géré par `supervisor` qui lance apache + cro
 
 inclus `composer` pour la gestion des dépendances PHP
 
-inclu également le container adminer (commun à toutes les branches)
-
-# XDebug
-
-Idem Apache (Jeedom + DB + phpmyadmin) avec l'extension XDebug activée dans le container Jeedom, utile pour débuger avec un IDE compatible Visual Studio Code par exemple.
+inclu également le container adminer
 
 # Master
 
-docker-compose complet pour 9 containers :
-* `installing` ; git clone pour avoir le projet sur l'host
-* `Jeedom` : base `PHP-FPM` + toutes les extensions PHP nécessaires
-* le scheduler : container pour remplacer le cron, exécute des actions planifiées dans d'autres containers 
-* `nginx` : le serveur HTML + proxy pour PHP-FPM
-* db
-* adminer
-* `portainer` : gestion graphique des containers docker
-* `zwavejs2mqtt` : pour les objets zwave
-* `mqtt` : serveur (broker) MQTT dédié
+docker-compose minimal pour 4 containers :
+* `jeedom` : base apache-php + les extentions PHP nécessaires et en particulier XDebug.
+* `mariaDb`
+* `PhpMyAdmin`
+* `premoweb/chadburn` pour le container qui émule la fonctionalité du 'cron'
+Utile pour débuger avec un IDE compatible Visual Studio Code par exemple.
 
-# Bullseye
-
-comme Master (9 containers) mais utilise la version Debian 11 Bullseye + php7.4 pour le container Jeedom.
+**Démarrage simplifié **: le script d'initialisation de jeedom installe (git clone) Jeedom, et si un backup Jeedom est présent dans le répertoire backup, il l'installe également. 
 
 # Beta
 
-Mix des 2 précédentes:
-* Jeedom sur apache + supervisord
-* db
-* adminer
-* MQTT
-* ZWavejs2Mqtt
+* `Jeedom `sur apache + supervisord
+* `db`
+* `adminer`
+* `MQTT` : serveur (broker) MQTT dédié
+* `ZWavejs2Mqtt `: pour les objets zwave
 * node-red
-* pas de installing ni nginx ni scheduler
 
 # Traefik
 
 Traefik est un reverse-proxy, permettant de gérer des noms de domaines et les certificats SSL (https) mais ne permet pas d'agir directement avec PHP-FPM, il faut donc conserver soit apache pour jeedom soit un autre nginx + php-fpm. [doc Traefik pour Docker](https://doc.traefik.io/traefik/v2.5/providers/docker/)
 
+Contient tout un tas de containers, pour l'exemple : installing / jeedom / db / scheduler / portainer / homebridge / mqtt / zwave2mqtt / traefik / elastic-search / kibana / filebeat
+
 # Nginx
 
 Concurrent de Traefik, cette branche l'a remplacé par Nginx Proxy Manager, un reverse-proxy configurable par une UI graphique très bien faite, qui gère également les certificats SSL.
-Le docker-compose contient donc NPM, Portainer-CE, MQTT, ZWave, Jeedom sur Apache, une BDD (MariaDB), un cron dédié dans son propre container... 
+Le docker-compose contient donc NPM, Portainer-CE, MQTT, ZWave, Jeedom sur Apache, une BDD (MariaDB), un cron dédié dans son propre container ... 
+
+# Supervisor
+
+A l'inverse, avec Supervisor on veut remettre tous les services dans le même container. L'entrypoint du container est donc le daemon supervisor, lequel est lui-même configuré pour lancer tous les autres services (à minima apache + cron + mariaDb)
