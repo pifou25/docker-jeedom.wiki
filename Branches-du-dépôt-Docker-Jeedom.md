@@ -13,7 +13,8 @@ docker-compose minimal pour 4 containers :
 * `mariaDb`
 * `PhpMyAdmin`
 * `premoweb/chadburn` pour le container qui émule la fonctionalité du 'cron'
-Utile pour débuger avec un IDE compatible Visual Studio Code par exemple.
+
+Cette stack est utilisée pour débuger avec un IDE compatible Visual Studio Code par exemple. La configuration est incluse dans le rép `.vscode`.
 
 **Démarrage simplifié **: le script d'initialisation de jeedom installe (git clone) Jeedom, et si un backup Jeedom est présent dans le répertoire backup, il l'installe également. 
 
