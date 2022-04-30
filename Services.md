@@ -55,7 +55,7 @@ Password: changeme) [[NPM Home page](https://nginxproxymanager.com/)] [[Docker](
 
 ## WatchTower
 
-Un service pour les monitorer tous - surveille le docker-hub et met à jour chaque image locale s'il y en existe une plus récente. [[WatchTower](https://containrrr.dev/watchtower/)]
+Un service pour les monitorer tous - surveille le docker-hub et met à jour chaque image locale s'il y en existe une plus récente. [[WatchTower](https://containrrr.dev/watchtower/)] -Note pour Jeedom il faudra relancer les dépendances du plugin après MAJ du container par WatchTower [[voir ce topic](https://community.jeedom.com/t/docker-et-mise-a-jour-des-dependances/47940/14?u=pifou)]
 
 ## ELK - ElasticSearch Kibana Filebeat
 
