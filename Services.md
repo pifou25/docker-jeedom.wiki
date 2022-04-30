@@ -2,7 +2,7 @@
 
 ## Jeedom
 
-Il s'agit d'une base buster avec php et - soit apache en tant que serveur HTTP, soit seulement le demon PHP-FPM pour mettre derrière un serveur proxy nginx.
+Il s'agit d'une base Debian Buster avec php et - soit apache en tant que serveur HTTP, soit seulement le demon PHP-FPM pour mettre derrière un serveur proxy nginx.
 cette image ne contient pas forcément le code applicatif php jeedom, celui-ci était dans un volume partagé et donc présent sur l'hôte de Docker.
 [[Jeedom](https://jeedom.com/fr/)] [[Community / Docker](https://community.jeedom.com/c/materiel-jeedom-hardware/docker/81)] [[Docker Hub](https://hub.docker.com/r/jeedom/jeedom/)] [[Github](https://github.com/jeedom/core)]
 
@@ -30,9 +30,9 @@ Outil graphique de gestion des images et containers Docker. [[Portainer CE (Comm
 
 Nécessaire si l'on choisit l'option PHP-FPM, le serveur Nginx reçoit les requêtes et les redirige selon des règles. C'est un serveur proxy, il se configure via le fichier `nginx.conf` avec une syntaxe vaguement json. [[Guide Nginx Débutant](http://nginx.org/en/docs/beginners_guide.html)] [[Docker](https://hub.docker.com/_/nginx)]
 
-## Ofelia - Scheduler
+## Scheduler
 
-Cette image permet de programmer des tâches, comme cron. Remplace le cron dans les images, il permet de déclencher des tâches dans les autres containers actifs. [[Github](https://github.com/mcuadros/ofelia)] [[Docker hub](https://hub.docker.com/r/mcuadros/ofelia)] - Image: `docker pull mcuadros/ofelia`
+**Ofelia **- Cette image permet de programmer des tâches, comme cron. Remplace le cron dans les images, il permet de déclencher des tâches dans les autres containers actifs. [[Github](https://github.com/mcuadros/ofelia)] [[Docker hub](https://hub.docker.com/r/mcuadros/ofelia)] - Image: `docker pull mcuadros/ofelia`
 
 Remplacé par le fork [[ChadBurn](https://github.com/PremoWeb/chadburn)] qui fait pareil mais en mieux.
 
@@ -52,6 +52,10 @@ Cette image contient le script nécessaire pour générer / renouveler des certi
 
 Concurrent de Traefik, fait la même chose (reverse proxy + certificat SSL) mais tout en ligne via l'UI, alors que Traefik fonctionne uniquement par paramétrage (ligne de commande ou fichiers de configuration). (1ère connexion: Email:    admin@example.com
 Password: changeme) [[NPM Home page](https://nginxproxymanager.com/)] [[Docker](https://registry.hub.docker.com/r/jc21/nginx-proxy-manager)] [[Github](https://github.com/jc21/nginx-proxy-manager)] [[Configurer PHP-FPM](https://github.com/jc21/nginx-proxy-manager/issues/58#issuecomment-822000582)]
+
+## WatchTower
+
+Un service pour les monitorer tous - surveille le docker-hub et met à jour chaque image locale s'il y en existe une plus récente. [[WatchTower](https://containrrr.dev/watchtower/)]
 
 ## ELK - ElasticSearch Kibana Filebeat
 
