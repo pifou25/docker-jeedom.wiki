@@ -63,9 +63,14 @@ Combo gagnant de 3 containers pour récolter les logs de Docker (Filebeat), les 
 
 https://www.sarulabs.com/post/5/2019-08-12/sending-docker-logs-to-elasticsearch-and-kibana-with-filebeat.html
 
-# Yourls
+## Yourls
 
-Shortener URL. gadget pour raccourcir les URL
+[[Shortener URL](https://yourls.org/) ]gadget pour raccourcir les URL
+
+## Bitwarden
+
+Bitwarden est un gestionnaire de mots de passes. On peut utiliser l'application Mobile (Android ou Apple) et / ou Desktop (Windows Linux MacOS) et / ou les extensions de navigateurs (Chrome Edge & co). Les mots de passe sont conservés dans un coffre-fort online (dans le cloud) mais on peut également  héberger son propre serveur Bitwarden chez soi - [[notamment via Docker](https://hub.docker.com/r/bitwarden/setup)]. Mais il est très lourd (nombreux containers)
+[[VaultWarden](https://github.com/dani-garcia/vaultwarden)] est une version light du serveur Bitwarden (1 seul container) fonctionnant sur un Raspberry (3 ou 4) et compatible avec les applications Bitwarden. [[Vaultwarden Backup](https://hub.docker.com/r/bruceforce/vaultwarden-backup)] permet de planifier un backup des données Bitwarden.
 
 # Stack
 
