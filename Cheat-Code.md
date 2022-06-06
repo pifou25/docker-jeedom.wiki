@@ -1,0 +1,66 @@
+# Docker
+
+ceci pour inspecter tous les containers, trouver leur nom & adresse IP respectifs:
+```
+docker ps -q | xargs -n 1 docker inspect --format '{{ .Name }} {{range .NetworkSettings.Networks}} {{.IPAddress}}{{end}}' | sed 's#^/##';
+```
+cela pour inspecter tous les containers, trouver leur labels:
+
+```
+docker ps -q | xargs -n 1 docker inspect -f '{{ printf "%s\n" .Name }} {{ range $k, $v := .Config.Labels -}}{{ printf "\t%s = %s\n" $k $v }}{{end }}'
+```
+Et idem pour avoir la liste des variables d'environnement des containers:
+```
+docker ps -q | xargs -n 1 docker inspect -f '{{ printf "%s\n" .Name }} {{ range $k, $v := .Config.Env -}}{{ printf "\t%d = %s\n" $k $v }}{{end }}'
+```
+Get docker logs size:
+```
+sudo sh -c "du -ch /var/lib/docker/containers/*/*-json.log"
+```
+# SQL
+
+Créer une bdd et un utilisateur avec tous les droits dessus : 
+```
+CREATE USER 'dbuser'@'%' IDENTIFIED BY 'mypassword';
+CREATE DATABASE IF NOT EXISTS `dbname`;
+GRANT ALL PRIVILEGES ON `dbname`.* TO 'dbuser'@'%';
+flush privileges;
+```
+Change password : 
+`ALTER USER 'userName'@'localhost' IDENTIFIED BY 'New-Password-Here';`
+
+# Shell 
+
+## mysql
+Executer une commande SQL (ici créer un utilisateur)
+```
+mysql --host=${MYSQL_HOST} --user=${MYSQL_USER} --password=${MYSQL_PASSWORD} -e "CREATE USER 'tst'@'localhost' IDENTIFIED BY 'tst';"
+```
+Exporter une bdd dans un fichier SQL
+```
+mysqldump --host=db --port=3306 --user=jeedom --password='jeedom' jeedom  > /var/www/html/DB_backup.sql
+```
+
+## tar gz
+tar = copier des fichiers dans une seule archive ( 1 fichier ); gz = compression du fichier archive. Regrouper les 2 opérations:
+```
+mysqldump -h localhost -u username -ppassword -d dbname | gzip -c > /tmp/archive.sql.gz
+```
+(attention, pour mysql, pas d'espace entre -p et la valeur du mot de passe)
+
+Opération inverse: gunzip + import du fichier SQL dans la bdd
+```
+gunzip < /tmp/archive.sql.gz | mysql -h localhost  -u username -ppassword -d dbname
+```
+
+
+# .bashrc
+
+Ce fichier contient les alias de commandes personnalisées. Ajouter celle-ci, pour créer la commande `logs` à la place de `docker logs -n 10` : 
+```
+alias logs='/usr/bin/docker logs -n 10 '
+```
+
+
+
+
