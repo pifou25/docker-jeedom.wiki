@@ -42,7 +42,15 @@ mysqldump --host=db --port=3306 --user=jeedom --password='jeedom' jeedom  > /var
 ```
 
 ## tar gz
-tar = copier des fichiers dans une seule archive ( 1 fichier ); gz = compression du fichier archive. Regrouper les 2 opérations:
+tar = copier des fichiers dans une seule archive ( 1 fichier ); gz = compression du fichier archive. Regrouper les 2 opérations: on peut ajouter une liste de fichiers / répertoires à exclure de la sauvegarde. 
+```
+tar czf my_archive.tar.gz --exclude={"logs","docker-compose","*.log","*.log.gz"} data_to_save
+```
+Opération inverse:
+```
+tar -xvf -C destination file
+```
+Pour MySQL - ou autre outil de sauvegarde - on peut enchainer les 2 commandes, mysqldump + gzip:
 ```
 mysqldump -h localhost -u username -ppassword -d dbname | gzip -c > /tmp/archive.sql.gz
 ```
