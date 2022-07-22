@@ -12,10 +12,10 @@ Dévelopmement Continu / Intégration Continue ==> Continuous Development / Cont
 
 ## Github Actions
 
-Add the yml config file into /github/workflow directory, ex:
+Add the yml config file into /.github/workflow directory, ex:
 https://github.com/pifou25/jeedom-core/tree/phpdocs/.github/workflows
 
-Then, one fine the build result in the [Action] tab of the Github repository.
+Then, you find the build logs in the [Action] tab of the Github repository.
 
 ## CircleCi
 
