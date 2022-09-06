@@ -17,6 +17,11 @@ Get docker logs size:
 ```
 sudo sh -c "du -ch /var/lib/docker/containers/*/*-json.log"
 ```
+Utiliser un container docker mosquitto pour générer un fichier password dans mon hôte:
+```
+docker run -ti --rm -v $PWD:/tmp eclipse-mosquitto mosquitto_passwd -c /tmp/passtest jeedom
+```
+
 # SQL
 
 Créer une bdd et un utilisateur avec tous les droits dessus : 
