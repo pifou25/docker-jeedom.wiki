@@ -41,6 +41,14 @@ Exporter une bdd dans un fichier SQL
 mysqldump --host=db --port=3306 --user=jeedom --password='jeedom' jeedom  > /var/www/html/DB_backup.sql
 ```
 
+## mosquitto_passwd
+Utilitaire pour générer le fichier d'authentification pour le broquer MQTT (le fichier contient le login:mot de passe crypté)
+https://mosquitto.org/man/mosquitto_passwd-1.html
+Syntaxe pour générer le fichier `passtest` pour l'utilisateur `jeedom`: l'utilitaire demandera alors d'entrer le mot de passe (2 fois pour confirmation) et génèrera le fichier passtest dans le répertoire courant.
+```
+mosquitto_passwd -c passtest jeedom
+```
+
 ## tar gz
 tar = copier des fichiers dans une seule archive ( 1 fichier ); gz = compression du fichier archive. Regrouper les 2 opérations: on peut ajouter une liste de fichiers / répertoires à exclure de la sauvegarde. 
 ```
