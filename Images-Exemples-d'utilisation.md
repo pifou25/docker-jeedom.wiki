@@ -19,7 +19,7 @@ j'utilise toujours le répertoire courant $PWD comme source du projet, et je dir
 ```
 docker run --rm -ti -v $PWD:/var/www/html -p 8080:80 php:7.3-apache-buster
 ```
-Pour Jeedom il faudra faire un fichier Dockerfile spécifique pour ajouter des extensions php nécessaires, puis builder et lancer la commande docker run sur cette nouvelle image ==> image **jeedom:light** (allégé car ne contient que apache-php et les extensions nécessaires - manque donc tous les autres process: cron atd mysql à minima)
+Pour Jeedom il faudra faire un fichier Dockerfile spécifique pour ajouter des extensions php nécessaires, puis builder et lancer la commande docker run sur cette nouvelle image ==> image **jeedom:light** (allégé car ne contient que apache-php et les extensions nécessaires - manque donc tous les autres process: cron atd mysql à minima, fail2ban...)
 
 Ou alors, la pensée inverse d'un heavy-fat container, the **jeedom:full** qui contient la full install, standalone, tous les process & démons requis dans 1 seul container, gérés par supervisor.
 
