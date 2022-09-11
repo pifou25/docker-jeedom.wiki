@@ -21,6 +21,10 @@ Utiliser un container docker mosquitto pour générer un fichier password dans m
 ```
 docker run -ti --rm -v $PWD:/tmp eclipse-mosquitto mosquitto_passwd -c /tmp/passtest jeedom
 ```
+Utiliser un container MariaDB (ou MySql) existant pour exécuter du code SQL: avec docker il faut utiliser le nom du conteneur (ici il sera de la forme nginx_db_1, soit [stack]_[service]_1) mais avec compose on n'utilise juste que le nom du service:
+```
+docker compose exec -ti db mysql -p
+```
 
 # SQL
 
