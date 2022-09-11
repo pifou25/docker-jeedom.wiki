@@ -41,13 +41,13 @@ Change password :
 # Shell 
 
 ## mysql
-Executer une commande SQL (ici créer un utilisateur)
+Executer une commande SQL (ici créer un utilisateur) avec l'option -e
 ```
 mysql --host=${MYSQL_HOST} --user=${MYSQL_USER} --password=${MYSQL_PASSWORD} -e "CREATE USER 'tst'@'localhost' IDENTIFIED BY 'tst';"
 ```
 Exporter une bdd dans un fichier SQL
 ```
-mysqldump --host=db --port=3306 --user=jeedom --password='jeedom' jeedom  > /var/www/html/DB_backup.sql
+mysqldump --host=db --port=3306 --user=jeedom --password='jeedom' --databases jeedom  > /var/www/html/DB_backup.sql
 ```
 
 ## mosquitto_passwd
@@ -81,7 +81,7 @@ gunzip < /tmp/archive.sql.gz | mysql -h localhost  -u username -ppassword -d dbn
 
 # .bashrc
 
-Ce fichier contient les alias de commandes personnalisées. Ajouter celle-ci, pour créer la commande `logs` à la place de `docker logs -n 10` : 
+Ce fichier présent dans le répertoire "home/<user>" contient les alias de commandes personnalisées. Ajouter celle-ci, pour créer la commande `logs` à la place de `docker logs -n 10` : 
 ```
 alias logs='/usr/bin/docker logs -n 10 '
 ```
