@@ -72,6 +72,8 @@ Reference [Docker Compose](https://docs.docker.com/compose/reference/down/) [Doc
 
 [Traefik Pour Docker](https://doc.traefik.io/traefik/providers/docker/) et en particulier [ACME Challenge OVH](https://doc.traefik.io/traefik/user-guides/docker-compose/acme-dns/#setup) et aussi le [Certificat Wildcard Letsencrypt Traefik](https://computerz.solutions/traefik-ssl-wildcard-letsencrypt/)
 
+[Fixer le port d'une clé USB par son ID](https://community.jeedom.com/t/changement-inopine-port-usb-cle-zwave/18767/9?u=pifou)
+
 # Download docker image from Docker Hub ?
 
 L'image est enregistrée sur le docker hub elle n'est plus à jour :
