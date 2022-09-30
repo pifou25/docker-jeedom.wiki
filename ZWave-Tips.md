@@ -18,4 +18,11 @@ see the API doc : https://zwave-js.github.io/node-zwave-js/#/api/node?id=refresh
 The location and device are set into the zwaveJs2Mqtt application. The application name is also in the app, <setting> <mqtt> <name> = Zwavejs2Mqtt, this is the application name used to build the full MQTT path.
 The first base prefix `zwave`is the default one, also customisable in the setting mqtt parameters... The generic path will be: `<prefix>/_CLIENTS/ZWAVE_GATEWAY-<name>/api/refreshValues/set`
 
+# Refresh command ?
+
+Add a command as the `refresh` command by adding the logical id:
+`"logicalId": "refresh",`
+
+
 https://community.jeedom.com/t/tuto-jmqtt-mosquitto-zwavejs2mqtt/62882/64?u=pifou
+https://community.jeedom.com/t/jmqtt-partage-de-template/71743/36?u=pifou
