@@ -2,8 +2,6 @@
 
 There is 2 requirements: the nodeId info, and the refresh command
 
-https://zwave-js.github.io/node-zwave-js/#/api/controller
-
 ## nodeId information
 
 Information Number with the path `zwave/{location}/{device}/status[nodeId]` ( e.g. `zwave/Maison/Ampoule2/status[nodeId]`), named nodeId.
@@ -12,6 +10,8 @@ Information Number with the path `zwave/{location}/{device}/status[nodeId]` ( e.
 
 The Default Action Command with path `zwave/_CLIENTS/ZWAVE_GATEWAY-<Zwavejs2Mqtt>/api/refreshValues/set` and the value is the previous named information :
 `{"args": [#[location][device][nodeId]#]}`
+
+see the API doc : https://zwave-js.github.io/node-zwave-js/#/api/node?id=refreshvalues
 
 ## parameters
 
