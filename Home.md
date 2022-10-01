@@ -59,6 +59,9 @@ web:
     - KEY: "value"
 ```
 
+Exemple intéressant d'un `if` dans un Dockerfile en fonction d'une variable d'environnement. Pour ajouter - ou pas - xdebug par un simple paramètre... 
+https://github.com/llaumgui/docker-images-php-fpm/blob/main/8.0/Dockerfile
+
 ## Liens utiles
 
 [docker hub container PHP supported tags](https://github.com/docker-library/docs/blob/master/php/README.md#supported-tags-and-respective-dockerfile-links) et 
