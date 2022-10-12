@@ -62,6 +62,10 @@ web:
 Exemple intéressant d'un `if` dans un Dockerfile en fonction d'une variable d'environnement. Pour ajouter - ou pas - xdebug par un simple paramètre... 
 https://github.com/llaumgui/docker-images-php-fpm/blob/main/8.0/Dockerfile
 
+Voir les bonnes idées sur ce projet: https://github.com/edgd1er/jeedom-rpi
+* copier des fichiers utiles depuis le repo Jeedom (pour rester à jour des MAJ)
+* build multi-plateformes et multi-arguments pour générer plusieurs TAGs
+
 ## Liens utiles
 
 [docker hub container PHP supported tags](https://github.com/docker-library/docs/blob/master/php/README.md#supported-tags-and-respective-dockerfile-links) et 
