@@ -23,7 +23,7 @@ The first base prefix `zwave`is the default one, also customisable in the settin
 Add a command as the `refresh` command by adding the logical id:
 `"logicalId": "refresh",`
 
-The simplest way is to add the #refresh_id# tag to the Jeedom equipment with the value = the refresh command action ID.
+The simplest way is to add the `refresh_id` tag to the Jeedom equipment with the value = the refresh command action ID.
 
 https://community.jeedom.com/t/tuto-jmqtt-mosquitto-zwavejs2mqtt/62882/64?u=pifou
 https://community.jeedom.com/t/jmqtt-partage-de-template/71743/36?u=pifou
