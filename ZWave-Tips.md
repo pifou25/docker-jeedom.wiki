@@ -27,3 +27,4 @@ The simplest way is to add the #refresh_id# tag to the Jeedom equipment with the
 
 https://community.jeedom.com/t/tuto-jmqtt-mosquitto-zwavejs2mqtt/62882/64?u=pifou
 https://community.jeedom.com/t/jmqtt-partage-de-template/71743/36?u=pifou
+https://community.jeedom.com/t/modifier-le-logicalid-dune-commande/91651/4
