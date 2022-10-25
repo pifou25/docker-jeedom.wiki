@@ -63,6 +63,7 @@ Exemple intéressant d'un `if` dans un Dockerfile en fonction d'une variable d'e
 https://github.com/llaumgui/docker-images-php-fpm/blob/main/8.0/Dockerfile
 https://stackoverflow.com/questions/43654656/dockerfile-if-else-condition-with-external-arguments
 
+[Script Install Mysql Server](https://gist.github.com/xoxefdp/f5a0dfb61bc26cfd070f194c3c67100e)
 
 Voir les bonnes idées sur ce projet: https://github.com/edgd1er/jeedom-rpi
 * copier des fichiers utiles depuis le repo Jeedom (pour rester à jour des MAJ)
