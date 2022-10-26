@@ -96,6 +96,6 @@ lister l'image docker:
 
 démarrer une instance de l'image avec docker run ...
 
-Démarrer l'image officielle après l'avoir téléchargé, avec le nom / hosname / port de publication:
+Démarrer l'image officielle après l'avoir téléchargé, avec le nom / hosname / volume partagé / port de publication:
 
-`$ docker run --name jeedom --hostname jeedom --detach --publish 80:80 jeedom/jeedom`
+`$ docker run --name jeedom --hostname jeedom --detach -v $PWD/jeedom:/var/www/html --publish 80:80 jeedom/jeedom`
