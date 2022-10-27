@@ -62,4 +62,4 @@ Le `superviseur` permet de lancer et gérer à son tour plusieurs processus
 * fail2ban - sécurité (utilisé dans un container docker discutable)
 * un script d'initialisation
 
-Supervisor peut s'installer par shell (`apt install supervisor`) ou python (`pip3 install supervisor`). Les fichiers de conf sont dans `/etc/supervisor/conf.d` par défaut.
+Supervisor peut s'installer par shell (`apt install supervisor` = 3.3.5 avec debian:10) ou python (`pip3 install supervisor` = 4.2.4 avec python3). Les fichiers de conf sont dans `/etc/supervisor/conf.d` par défaut.
