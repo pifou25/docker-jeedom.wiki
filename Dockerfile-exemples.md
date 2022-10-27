@@ -51,3 +51,15 @@ https://baptiste.bouchereau.pro/fr/tutoriel/d%C3%A9bugger-une-application-php-do
 
 Voir l'extention pour Chrome [Xdebug Helper](https://chrome.google.com/webstore/detail/xdebug-helper/eadndfjplgieldjbigjakmdgkmoaaaoc)
 ...
+
+# Supervisor
+
+Le `superviseur` permet de lancer et gérer à son tour plusieurs processus
+* apache - serveur HTTP & PHP
+* mysql - base de données
+* cron - plannificateur des tâches
+* atd - idem cron
+* fail2ban - sécurité (utilisé dans un container docker discutable)
+* un script d'initialisation
+
+Supervisor peut s'installer par shell (`apt install supervisor`) ou python (`pip3 install supervisor`). Les fichiers de conf sont dans `/etc/supervisor/conf.d` par défaut.
