@@ -20,7 +20,7 @@ Eclipse-Mosquitto, un serveur - broker - de messages MQTT. [[docker](https://hub
 
 ## zwaveJsMqtt
 
-Le projet qui écoute le protocole ZWave et convertit les messages zwave dans le serveur MQTT et réciproquement. [[docker](https://hub.docker.com/r/zwavejs/zwavejs2mqtt)] [[github](https://github.com/zwave-js/zwavejs2mqtt)] [[z-wave](https://www.z-wave.com/)]
+Le projet qui écoute le protocole ZWave et convertit les messages zwave dans le serveur MQTT et réciproquement. [[docker](https://hub.docker.com/r/zwavejs/zwavejs2mqtt)] [[github](https://github.com/zwave-js/zwavejs2mqtt)] [[z-wave](https://www.z-wave.com/)] est devenu [zwave-js-ui](https://github.com/zwave-js/zwave-js-ui)
 
 ## Portainer
 
@@ -38,7 +38,7 @@ Remplacé par le fork [[ChadBurn](https://github.com/PremoWeb/chadburn)] qui fai
 
 ## Git - Installing
 
-Cette image est utile à l'installation pour télécharger via git (clone) des projets sur l'hôte Docker, via un volume partagé. Il se lance, télécharge l'application puis s'arrête. (mais ne marche pas)
+Cette image est utile à l'installation pour télécharger via git (clone) des projets sur l'hôte Docker, via un volume partagé. Il se lance, télécharge l'application puis s'arrête. (mais ne marche pas - abandonné)
 
 ## Certbot
 
@@ -50,7 +50,7 @@ Cette image contient le script nécessaire pour générer / renouveler des certi
 
 ## Nginx Proxy Manager
 
-Concurrent de Traefik, fait la même chose (reverse proxy + certificat SSL) mais tout en ligne via l'UI, alors que Traefik fonctionne uniquement par paramétrage (ligne de commande ou fichiers de configuration). (1ère connexion: Email:    admin@example.com
+Concurrent de Traefik, fait la même chose (reverse proxy + certificat SSL) mais tout en ligne via l'UI, alors que Traefik fonctionne uniquement par paramétrage (ligne de commande ou fichiers de configuration). (1ère connexion: Email: admin@example.com
 Password: changeme) [[NPM Home page](https://nginxproxymanager.com/)] [[Docker](https://registry.hub.docker.com/r/jc21/nginx-proxy-manager)] [[Github](https://github.com/jc21/nginx-proxy-manager)] [[Configurer PHP-FPM](https://github.com/jc21/nginx-proxy-manager/issues/58#issuecomment-822000582)]
 
 ## WatchTower
@@ -71,6 +71,10 @@ https://www.sarulabs.com/post/5/2019-08-12/sending-docker-logs-to-elasticsearch-
 
 Bitwarden est un gestionnaire de mots de passes. On peut utiliser l'application Mobile (Android ou Apple) et / ou Desktop (Windows Linux MacOS) et / ou les extensions de navigateurs (Chrome Edge & co). Les mots de passe sont conservés dans un coffre-fort online (dans le cloud) mais on peut également  héberger son propre serveur Bitwarden chez soi - [[notamment via Docker](https://hub.docker.com/r/bitwarden/setup)]. Mais il est très lourd (nombreux containers)
 [[VaultWarden](https://github.com/dani-garcia/vaultwarden)] est une version light du serveur Bitwarden (1 seul container) fonctionnant sur un Raspberry (3 ou 4) et compatible avec les applications Bitwarden. [[Vaultwarden Backup](https://hub.docker.com/r/bruceforce/vaultwarden-backup)] permet de planifier un backup des données Bitwarden.
+
+## Redis
+
+Un outil pour mettre en cache, améliore la réactivité du système, est compatible Jeedom. [[docker](https://hub.docker.com/_/redis)] [[install](https://community.jeedom.com/t/moteur-de-cache-prise-en-charge-de-redis/46451/6?u=pifou)]
 
 ## TODO : Serveur de mails SMTP
 
