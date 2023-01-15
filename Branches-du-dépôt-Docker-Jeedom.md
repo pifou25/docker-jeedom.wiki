@@ -10,14 +10,9 @@ Cette stack est utilisée pour débuger avec un IDE compatible Visual Studio Cod
 
 **Démarrage simplifié **: le script d'initialisation de jeedom installe (git clone) Jeedom, et si un backup Jeedom est présent dans le répertoire backup, il l'installe également. 
 
-# Beta
+# Develop
 
-* `Jeedom `sur apache + supervisord
-* `db`
-* `adminer`
-* `MQTT` : serveur (broker) MQTT dédié
-* `ZWavejs2Mqtt `: pour les objets zwave
-* node-red
+La branche Dev, pour tester les `multi-Build` du workflow github. Génère toutes les images dans le Docker hub (Jeedom Full ou Light, avec ou sans XDebug...)
 
 # Traefik
 
