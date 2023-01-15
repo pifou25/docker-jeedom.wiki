@@ -25,7 +25,3 @@ Contient tout un tas de containers, pour l'exemple : installing / jeedom / db / 
 Concurrent de Traefik, cette branche l'a remplacé par Nginx Proxy Manager, un reverse-proxy configurable par une UI graphique très bien faite, qui gère également les certificats SSL.
 Le docker-compose contient donc NPM, Portainer-CE, MQTT, ZWave, Jeedom sur Apache, une BDD (MariaDB), un cron dédié dans son propre container et PhpMyAdmin.
 Créer le fichier .env avec les variables d'environnement minimales. Et éventuellement un backup dans le répertoire /backup qui sera importé au premier démarrage de la stack (initialisation) pour lancer directement un Jeedom fonctionnel. 
-
-# Supervisor
-
-A l'inverse, avec Supervisor on veut remettre tous les services dans le même container. L'entrypoint du container est donc le daemon supervisor, lequel est lui-même configuré pour lancer tous les autres services (à minima apache + cron + mariaDb)
