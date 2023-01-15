@@ -1,11 +1,3 @@
-# Apache
-
-Cas simple db + Jeedom all-in-one géré par `supervisor` qui lance apache + cron
-
-inclus `composer` pour la gestion des dépendances PHP
-
-inclu également le container adminer
-
 # Master
 
 docker-compose minimal pour 4 containers :
