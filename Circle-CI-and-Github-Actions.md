@@ -17,6 +17,8 @@ https://github.com/pifou25/jeedom-core/tree/phpdocs/.github/workflows
 
 Then, you find the build logs in the [Action] tab of the Github repository.
 
+The Docker doc about Github Actions: https://docs.docker.com/build/ci/github-actions/examples/#update-docker-hub-repository-description
+
 ## CircleCi
 
 Add the yml config file into .circleci directory ex: 
