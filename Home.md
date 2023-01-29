@@ -1,22 +1,14 @@
 # Git et Build image from Scratch ?
 
-## cloner la configuration Docker
+## Lancer le build de l'image + run
 
 `git clone https://github.com/pifou25/docker-jeedom.git`
 
-La version par défaut est jeedom v4.1 sur buster. Choisir une image en v4.2 avec la branche beta:
+se placer dans le répertoire créé, copier le fichier .env.default en .env, modifier les mot de passe... puis lancer le build + run docker en mode detach:
 
-`git clone https://github.com/pifou25/docker-jeedom.git -b beta`
+`docker compose up -d`
 
-## Lancer le build de l'image + run
-
-se placer dans le répertoire créé, créer le fichier .env avec le mot de passe root DB sur le modèle de .env.default ... puis lancer le build + run docker en mode detach:
-
-`docker-compose run -d`
-
-Ceci build et démarre 3 containers qui ont pour nom: jeedom db et adminer (ou bien phpmyadmin)
-
-Se connecter sur le port 80 pour avoir la mire de Jeedom, qui demande la configuration du serveur Mysql: remplacer `localhost` par `db` qui est le nom du container mysql, et mettre le mot de passe root du fichier .env (par défaut: admin), pour finaliser l'installation de Jeedom.
+Ceci build et démarre plusieurs containers qui ont pour nom: jeedom, db, scheduler, et adminer (ou bien phpmyadmin)
 
 Lorsque l'installation est terminée, se connecter à Jeedom (admin / admin, modifier le mot de passe à la 1ère connexion, puis ensuite, se connecter également au market Jeedom, pour enfin accéder au Dashboard).
 
@@ -70,6 +62,11 @@ Voir les bonnes idées sur ce projet: https://github.com/edgd1er/jeedom-rpi
 * build multi-plateformes et multi-arguments pour générer plusieurs TAGs
 
 ## Liens utiles
+
+### Jeedom Community
+
+* [Tuto Dev facile avec VS Code et Docker](https://community.jeedom.com/t/tuto-dev-et-debug-de-jeedom-sous-windows-avec-vscode-et-docker/80751)
+* [Création d'un Plugin](https://community.jeedom.com/t/how-to-creation-dun-plugin/25853)
 
 [docker hub container PHP supported tags](https://github.com/docker-library/docs/blob/master/php/README.md#supported-tags-and-respective-dockerfile-links) et 
 [readme sur github](https://github.com/docker-library/docs/blob/master/php/README.md#supported-tags-and-respective-dockerfile-links): supporte PHP jusqu'à 8.0 et 8.1, sur les Debian 10 (Buster) et 11 (Bullseye)
