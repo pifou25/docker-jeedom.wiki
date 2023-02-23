@@ -76,6 +76,10 @@ Bitwarden est un gestionnaire de mots de passes. On peut utiliser l'application 
 
 Un outil pour mettre en cache, améliore la réactivité du système, est compatible Jeedom. [[docker](https://hub.docker.com/_/redis)] [[install](https://community.jeedom.com/t/moteur-de-cache-prise-en-charge-de-redis/46451/6?u=pifou)]
 
+## CrowdSec
+
+Equivalent de Fail2Ban pour les containers Docker [[Docker](https://hub.docker.com/r/crowdsecurity/crowdsec)] [[Secure Compose Stack with CrowdSec](https://www.crowdsec.net/blog/secure-docker-compose-stacks-with-crowdsec)]
+
 ## TODO : Serveur de mails SMTP
 
 ... work in progress ...
