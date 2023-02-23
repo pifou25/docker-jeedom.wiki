@@ -86,6 +86,10 @@ Ce fichier présent dans le répertoire "home/<user>" contient les alias de comm
 alias logs='/usr/bin/docker logs -n 10 '
 ```
 
-
-
+# GIT
+Windows trick to get rid off the +x bit of binary / executable files:
+https://stackoverflow.com/questions/6476513/git-file-permissions-on-windows 
+```
+git config core.filemode false
+```
 
