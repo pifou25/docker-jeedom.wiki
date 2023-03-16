@@ -71,13 +71,19 @@ Pour MySQL - ou autre outil de sauvegarde - on peut enchainer les 2 commandes, m
 ```
 mysqldump -h localhost -u username -ppassword -d dbname | gzip -c > /tmp/archive.sql.gz
 ```
-(attention, pour mysql, pas d'espace entre -p et la valeur du mot de passe)
+(attention, pour mysql, pas d'espace entre -p et la valeur du mot de passe. Simples quotes pour se protéger des caractères spéciaux.)
 
 Opération inverse: gunzip + import du fichier SQL dans la bdd
 ```
 gunzip < /tmp/archive.sql.gz | mysql -h localhost  -u username -ppassword -d dbname
 ```
+Affichage d'une 'progress-bar' avec `pv` lors de l'export / import : après pv il faut estimer la taille finale (non zippée)
+```
+mysqldump -h hostname -u username -p'clear_password' \
+   --single-transaction --quick --hex-blob --routines --triggers --no-create-db --compress database_name | pv -W -s 10g | gzip -c > /tmp/archive.prod.sql.gz
 
+gunzip < archive.prod.sql.gz | pv -W -s 10g | mysql -h hostname  -u username -p'clear password' database_name
+```
 
 # .bashrc
 
