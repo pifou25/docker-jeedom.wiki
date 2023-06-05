@@ -6,14 +6,16 @@ Le script ./install.sh download le Jeedom officiel, il faut donc modifier ce scr
 2. maj et install du package wget (si besoin)
 3. download le script install.sh
 4. sed remplace l'URL de jeedom par la mienne
-5. Ajout du flag exécution
-6. installation de Jeedom
+5. sed pour le rep jeedom-core-* au lieu de core-
+6. Ajout du flag exécution
+7. installation de Jeedom
 
 ```
 docker run -ti --rm -p 80:80 debian bash
 apt update && apt install -y wget
 wget https://raw.githubusercontent.com/pifou25/jeedom-core/beta/install/install.sh
 sed -i -e "s%github.com/jeedom/core%github.com/pifou25/jeedom-core%g" install.sh
+sed -i -e "s%/root/core-%/root/jeedom-core-%g" install.sh
 chmod +x install.sh
 ./install.sh -v beta
 ```
