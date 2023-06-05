@@ -1,3 +1,23 @@
+# Démarrer mon propre Jeedom
+
+Le script ./install.sh download le Jeedom officiel, il faut donc modifier ce script après download (à défaut de le modifier de manière pérenne au risque de push une modif non voulue dans le core)...
+
+1. Démarrer Debian dans un container docker (si besoin)
+2. maj et install du package wget (si besoin)
+3. download le script install.sh
+4. sed remplace l'URL de jeedom par la mienne
+5. Ajout du flag exécution
+6. installation de Jeedom
+
+```
+docker run -ti --rm -p 80:80 debian bash
+apt update && apt install -y wget
+wget https://raw.githubusercontent.com/pifou25/jeedom-core/beta/install/install.sh
+sed -i -e "s%github.com/jeedom/core%github.com/pifou25/jeedom-core%g" install.sh
+chmod +x install.sh
+./install.sh
+```
+
 # Commandes utiles utilisant des images officielles
 
 ## Composer: installer les dépendances
