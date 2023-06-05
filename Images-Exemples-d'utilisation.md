@@ -15,7 +15,7 @@ apt update && apt install -y wget
 wget https://raw.githubusercontent.com/pifou25/jeedom-core/beta/install/install.sh
 sed -i -e "s%github.com/jeedom/core%github.com/pifou25/jeedom-core%g" install.sh
 chmod +x install.sh
-./install.sh
+./install.sh -v beta
 ```
 
 # Commandes utiles utilisant des images officielles
