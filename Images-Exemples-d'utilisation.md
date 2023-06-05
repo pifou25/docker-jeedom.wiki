@@ -11,7 +11,7 @@ Le script ./install.sh download le Jeedom officiel, il faut donc modifier ce scr
 7. installation de Jeedom
 
 ```
-docker run -ti --rm -p 80:80 debian bash
+docker run -ti --rm -p 80:80 debian:11-slim bash
 apt update && apt install -y wget
 wget https://raw.githubusercontent.com/pifou25/jeedom-core/beta/install/install.sh
 sed -i -e "s%github.com/jeedom/core%github.com/pifou25/jeedom-core%g" install.sh
