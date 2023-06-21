@@ -40,4 +40,6 @@ RUN mv /root/.symfony5/bin/symfony /usr/local/bin/symfony
 
 # https://github.com/igorbrites/entity-generator-php
 RUN composer global require igorbrites/entity-generator=dev-master
+
+# check this https://github.com/dodo-it/entity-generator/
 ```
