@@ -22,3 +22,22 @@ improve z-wave nodes monitoring with some [code scenarios](https://nechry-automa
 
 Use phusion/baseimage for a 'all-in-one' Jeedom image with apache + php + mysql + cron + at + syslog + ...
 https://github.com/ByteInternet/baseimage-docker-buster or https://github.com/jgoerzen/docker-debian-base
+
+# PHP Entities Generator
+
+```
+FROM php
+
+# add composer
+COPY --from=composer:latest /usr/bin/composer /usr/local/bin/composer
+
+# add git and zip
+RUN apt update && apt install -y git zip
+
+# add symfony ?
+RUN curl -sS https://get.symfony.com/cli/installer | bash
+RUN mv /root/.symfony5/bin/symfony /usr/local/bin/symfony
+
+# https://github.com/igorbrites/entity-generator-php
+RUN composer global require igorbrites/entity-generator=dev-master
+```
