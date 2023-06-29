@@ -14,7 +14,7 @@ Lorsque l'installation est terminée, se connecter à Jeedom (admin / admin, mod
 
 ## Play-With-Docker
 
-un mode 'try-it-online' avec le site https://labs.play-with-docker.com/ : créer un container et lancer les 2 commandes suivantes:
+un mode 'try-it-online' avec le site https://labs.play-with-docker.com/ : ajouter une instance, et lancer les 2 commandes suivantes:
 ```
 wget https://raw.githubusercontent.com/pifou25/docker-jeedom/master/docker-compose.yml
 docker compose up -d
