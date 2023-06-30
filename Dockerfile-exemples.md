@@ -28,6 +28,10 @@ RUN docker-php-ext-install pdo pdo_mysql && docker-php-ext-enable pdo_mysql
 
 RUN curl -sS https://get.symfony.com/cli/installer | bash
 RUN mv /root/.symfony5/bin/symfony /usr/local/bin/symfony
+
+WORKDIR /app
+VOLUME /app
+RUN composer require dodo-it/entity-generator
 ```
 
 
