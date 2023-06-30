@@ -5,14 +5,31 @@ Image pour composer sur PHP cli debian (workaround sur le bug présent avec alpi
 ```
 FROM php:cli
 
-RUN apt-get -y update
-RUN apt-get -y install git unzip
+RUN apt-get -y update && apt-get -y install git unzip
 
 COPY --from=composer:latest /usr/bin/composer /usr/local/bin/composer
 
 WORKDIR /app
 VOLUME /app
 ```
+
+# symfony
+
+Together with symfony, add composer, some pdo & mysql extension for php, and git & zip packages
+```
+
+FROM php
+
+RUN apt-get -y update && apt-get -y install git unzip
+
+COPY --from=composer:latest /usr/bin/composer /usr/local/bin/composer
+
+RUN docker-php-ext-install pdo pdo_mysql && docker-php-ext-enable pdo_mysql
+
+RUN curl -sS https://get.symfony.com/cli/installer | bash
+RUN mv /root/.symfony5/bin/symfony /usr/local/bin/symfony
+```
+
 
 # Python
 
