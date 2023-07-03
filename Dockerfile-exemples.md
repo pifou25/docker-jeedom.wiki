@@ -33,7 +33,12 @@ WORKDIR /app
 VOLUME /app
 RUN composer require dodo-it/entity-generator
 ```
-
+Next, build the image / run the container:
+```
+docker build -t entity-generator .
+docker run --rm -v $PWD/entities:/app/entities --network jeedom_network -e MYSQL_HOSTNAME=db -e MYSQL_DATABASE=jeedom -e MYSQL_USERNAME=jeedom -e MYSQL_PASSWORD=jeedom entity-generator
+```
+This will connect to the database on `db` hostname, (login/pwd = jeedom/jeedom) and generate all database entities.
 
 # Python
 
