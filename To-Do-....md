@@ -43,3 +43,7 @@ RUN composer global require igorbrites/entity-generator=dev-master
 
 # check this https://github.com/dodo-it/entity-generator/
 ```
+
+run mariadb with init shema:
+`docker run --name my-mariadb -v /data:/var/lib/mysql -v /init.d:/docker-entrypoint-initdb.d -e MARIADB_ROOT_PASSWORD=admin -e MARIADB_DATABASE=jeedom -d mariadb:latest`
+and go !
