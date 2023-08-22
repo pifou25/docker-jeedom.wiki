@@ -47,5 +47,7 @@ RUN composer global require igorbrites/entity-generator=dev-master
 run mariadb with init shema and generate entities:
 ```
 docker run --name my-mariadb -v /root/data:/var/lib/mysql -v /root/init.d:/docker-entrypoint-initdb.d -e MARIADB_ROOT_PASSWORD=admin -e MARIADB_DATABASE=jeedom --network my-default -d mariadb:latest
-docker run --name generator -v /root/entities:/entities -e MYSQL_HOSTNAME=my-mariadb -e MYSQL_DATABASE=jeedom -e MYSQL_USERNAME=root -e MYSQL_PASSWORD=admin --network my-default --rm entity-generator
+docker run --name generator -v /root/entities:/app/entities -e MYSQL_HOSTNAME=my-mariadb -e MYSQL_DATABASE=jeedom -e MYSQL_USERNAME=root -e MYSQL_PASSWORD=admin --network my-default --rm entity-generator
+
+php index.php -hostname=my-mariadb -database=jeedom -username=root -password=admin 
 ```
