@@ -13,6 +13,10 @@ Et idem pour avoir la liste des variables d'environnement des containers:
 ```
 docker ps -q | xargs -n 1 docker inspect -f '{{ printf "%s\n" .Name }} {{ range $k, $v := .Config.Env -}}{{ printf "\t%d = %s\n" $k $v }}{{end }}'
 ```
+Et idem pour la liste des volumes (source & destination)
+```
+docker ps -q | xargs -n 1 docker inspect -f '{{ printf "%s\n" .Name }} {{ range $m := .Mounts -}}{{ printf "\t%s = %s\n" $m.Source $m.Destination }}{{end }}'
+```
 Get docker logs size:
 ```
 sudo sh -c "du -ch /var/lib/docker/containers/*/*-json.log"
