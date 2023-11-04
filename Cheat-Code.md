@@ -15,7 +15,7 @@ docker ps -q | xargs -n 1 docker inspect -f '{{ printf "%s\n" .Name }} {{ range 
 ```
 Et idem pour la liste des volumes (source & destination)
 ```
-docker ps -q | xargs -n 1 docker inspect -f '{{ printf "%s\n" .Name }} {{ range $m := .Mounts -}}{{ printf "\t%s = %s\n" $m.Source $m.Destination }}{{end }}'
+docker ps -a --format '{{ .ID }}' | xargs -I {} docker inspect -f '{{ .Name }}{{ printf "\n" }}{{ range .Mounts }}{{ printf "\n\t" }}{{ .Type }} {{ if eq .Type "bind" }}{{ .Source }}{{ end }}{{ .Name }} => {{ .Destination }}{{ end }}{{ printf "\n" }}' {}
 ```
 Get docker logs size:
 ```
