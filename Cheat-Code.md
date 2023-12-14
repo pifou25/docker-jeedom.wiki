@@ -89,6 +89,13 @@ mysqldump -h hostname -u username -p'clear_password' \
 gunzip < archive.prod.sql.gz | pv -W -s 10g | mysql -h hostname  -u username -p'clear password' database_name
 ```
 
+## Tree view
+ 
+recursive `tree` view (require perl):
+```
+ls -aR | grep ":$" | perl -pe 's/:$//;s/[^-][^\/]*\//    /g;s/^    (\S)/└── \1/;s/(^    |    (?= ))/│   /g;s/    (\S)/└── \1/'
+```
+
 # .bashrc
 
 Ce fichier présent dans le répertoire "home/<user>" contient les alias de commandes personnalisées. Ajouter celle-ci, pour créer la commande `logs` à la place de `docker logs -n 10` : 
