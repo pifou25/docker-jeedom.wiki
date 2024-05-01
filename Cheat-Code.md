@@ -31,7 +31,7 @@ docker compose exec -ti db mysql -p
 ```
 Installer les dépendances PHP - Composer dans notre répertoire courant, sans avoir installé ni PHP ni Composer: 
 ```
-docker run --rm -v $PWD:/app -w /app composer install
+docker run --rm -v $PWD:/app composer install
 ```
 
 
