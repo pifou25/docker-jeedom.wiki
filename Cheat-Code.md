@@ -29,6 +29,11 @@ Utiliser un container MariaDB (ou MySql) existant pour exécuter du code SQL: av
 ```
 docker compose exec -ti db mysql -p
 ```
+Installer les dépendances PHP - Composer dans notre répertoire courant, sans avoir installé ni PHP ni Composer: 
+```
+docker run --rm -v $PWD:/app -w /app composer install
+```
+
 
 # SQL
 
