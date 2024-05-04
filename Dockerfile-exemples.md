@@ -3,15 +3,29 @@
 Image pour composer sur PHP cli debian (workaround sur le bug présent avec alpine)
 
 ```
-FROM php:cli
+# PHP version required for bookworm is 8 minimum
+ARG PHP=7.3
+FROM php:${PHP}-cli as composer
 
-RUN apt-get -y update && apt-get -y install git unzip
+# Latest release
+COPY --from=composer/composer:latest-bin /composer /usr/bin/composer
 
-COPY --from=composer:latest /usr/bin/composer /usr/local/bin/composer
+RUN  apt-get update && \
+  apt-get install --no-install-recommends --no-install-suggests -q -y \
+  wget \
+  zip unzip
 
 WORKDIR /app
 VOLUME /app
 ```
+usage:
+* construire des images avec les versions PHP souhaitées:
+`docker build --build-arg PHP=7.3 -t composer:7.3 .`
+`docker build --build-arg PHP=8.2 -t composer:8.2 .`
+* supprimer l'installation précédente
+`rm -rf vendor/ composer.lock`
+* installer les dépendances ( upgrade + install) par exemple avec composer sous php7.3:
+` docker run --rm -v $PWD:/app -w /app composer:7.3 composer update`
 
 # symfony
 
