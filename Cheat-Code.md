@@ -47,6 +47,19 @@ flush privileges;
 Change password : 
 `ALTER USER 'userName'@'localhost' IDENTIFIED BY 'New-Password-Here';`
 
+# SQL + Docker
+Je souhaite importer un fichier volumineux dans une db mariadb qui tourne déjà. Je ne veux donc pas directement copier le fichier dans le container mariadb. A la place, je vais lancer un 2e container mariadb lié au 1er sur le même réseau, et avec un volume partagé contenant le fichier.
+```
+// go to dir
+cd /tmp/wher/is/my/backup
+// launch mariadb with same network <docker-network_default> and host volume share
+docker run -ti --rm -v "$PWD:/data" --network docker-network_default mariadb bash
+// goto data into container
+cd /data
+// import data sql file into <docker_mariadb-1> where other container name is the hostname
+mariadb --host docker-mariadb-1 --user root -p --skip-ssl --database mydatabase < myfile.sql
+```
+
 # Shell 
 
 ## mysql
