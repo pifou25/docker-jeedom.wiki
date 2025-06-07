@@ -24,30 +24,17 @@ Use phusion/baseimage for a 'all-in-one' Jeedom image with apache + php + mysql 
 https://github.com/ByteInternet/baseimage-docker-buster or https://github.com/jgoerzen/docker-debian-base
 
 # PHP Entities Generator
+Générer les entités PHP automatiquement à partir du schéma (SQL) de la base de données.
 
-```
-FROM php
+https://github.com/dodo-it/entity-generator
 
-# add composer
-COPY --from=composer:latest /usr/bin/composer /usr/local/bin/composer
+Voir en particulier l'intégration Docker & Compose qui permet d'automatiser cette étape dans un CI/CD Github Workflow & co.
 
-# add git and zip
-RUN apt update && apt install -y git zip
+# Open API Génération
+Cette fois il s'agit de générer l'API qui expose les services (REST ... ou pas) donc les entités et les interfaces.
 
-# add symfony ?
-RUN curl -sS https://get.symfony.com/cli/installer | bash
-RUN mv /root/.symfony5/bin/symfony /usr/local/bin/symfony
+* [Blog de présentation](https://www.propelauth.com/post/autogenerating-clients-with-fastapi-and-github-actions)
+* [Github Action API Generator](https://github.com/marketplace/actions/generate-client-library-w-the-openapitools-generator)
 
-# https://github.com/igorbrites/entity-generator-php
-RUN composer global require igorbrites/entity-generator=dev-master
 
-# check this https://github.com/dodo-it/entity-generator/
-```
 
-run mariadb with init shema and generate entities:
-```
-docker run --name my-mariadb -v /root/data:/var/lib/mysql -v /root/init.d:/docker-entrypoint-initdb.d -e MARIADB_ROOT_PASSWORD=admin -e MARIADB_DATABASE=jeedom --network my-default -d mariadb:latest
-docker run --name generator -v /root/entities:/app/entities -e MYSQL_HOSTNAME=my-mariadb -e MYSQL_DATABASE=jeedom -e MYSQL_USERNAME=root -e MYSQL_PASSWORD=admin --network my-default --rm entity-generator
-
-php index.php -hostname=my-mariadb -database=jeedom -username=root -password=admin 
-```
