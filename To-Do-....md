@@ -37,5 +37,5 @@ Cette fois il s'agit de générer l'API qui expose les services (REST ... ou pas
 * [Github Action API Generator](https://github.com/marketplace/actions/generate-client-library-w-the-openapitools-generator)
 
 La source de cette génération est un ficher (YAML ou JSON) au format Open-API. Il permet, outre la génération du code,
- de générer aussi automatiquement de la documentation ([ex pour l'API Open-AI](https://github.com/pifou25/jeedom-openai/tree/master/docs))
+ de générer aussi automatiquement de la documentation ([ex pour l'API Open-AI](https://github.com/pifou25/jeedom-openai/blob/master/docs/README.md))
 et aussi une page dynamique exposant la liste des Endpoints, qui permet de tester en ligne l'API ([ex de Swagger pour Open-AI](https://pifou25.github.io/jeedom-openai/index.html#/))
