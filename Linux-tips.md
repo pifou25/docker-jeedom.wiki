@@ -2,6 +2,7 @@
 
 `ncdu` petit utilitaire bien pratique pour visualiser la taille de chaque répertoire et naviguer
 
+## docker container logs
 Si c'est les logs des containers docker, il faut gérer leur option individuellement par exemple dans un docker-compose.yaml:
 ```
     logging:
@@ -9,3 +10,10 @@ Si c'est les logs des containers docker, il faut gérer leur option individuelle
         max-size: "10m"
         max-file: "1"
 ```
+## journalctl log size
+
+diminuer la tailla avec la valeur cousie ex: `journalctl --vacuum-size=200M`
+https://www.loggly.com/ultimate-guide/managing-journal-size/
+
+
+
