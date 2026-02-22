@@ -3,6 +3,10 @@
 `ncdu` petit utilitaire bien pratique pour visualiser la taille de chaque répertoire et naviguer
 
 ## docker container logs
+
+Vérifier la taille des logs par containers... on a des id de containers, voir [ici](https://github.com/pifou25/docker-jeedom/wiki/Cheat-Code#docker) pour récupérer leur nom
+`sudo sh -c "du -ch /var/lib/docker/containers/*/*-json.log"`
+
 Si c'est les logs des containers docker, il faut gérer leur option individuellement par exemple dans un docker-compose.yaml:
 ```
     logging:
