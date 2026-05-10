@@ -20,6 +20,9 @@ Si c'est les logs des containers docker, il faut gérer leur option individuelle
 diminuer la tailla avec la valeur cousie ex: `journalctl --vacuum-size=200M`
 https://www.loggly.com/ultimate-guide/managing-journal-size/
 
+### nettoyer le cache du gestionnaire apt
+en général dans /var/cache/apt/archives:
+`sudo apt-get clean`
 
 ### Diminuer le répertoire .git
 
