@@ -21,4 +21,13 @@ diminuer la tailla avec la valeur cousie ex: `journalctl --vacuum-size=200M`
 https://www.loggly.com/ultimate-guide/managing-journal-size/
 
 
+### Diminuer le répertoire .git
 
+`git repack -a -d -f --depth=250 --window=250`
+
+Plus agressif mais est une mauvaise pratique:
+`git gc --aggressive --prune=now`
+
+### Ecraser un fichier énorme sur lequel on n'a pas les droits
+
+`echo "" | sudo tee /path/to/the/file`
