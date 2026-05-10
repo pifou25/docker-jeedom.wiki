@@ -9,7 +9,7 @@ Vérifier la taille des logs par containers... on a des id de containers, voir [
 `sudo sh -c "du -ch /var/lib/docker/containers/*/*-json.log"`
 
 Si c'est les logs des containers docker, il faut gérer leur option individuellement par exemple dans un docker-compose.yaml:
-```
+```yaml
     logging:
       options:
         max-size: "10m"
@@ -30,6 +30,22 @@ en général dans /var/cache/apt/archives:
 
 Plus agressif mais est une mauvaise pratique:
 `git gc --aggressive --prune=now`
+
+S'il y a beaucoup de repo git dans le disque, on peut automatiser la recherche & repack avec ce genre de script:
+```bash
+#!/bin/bash
+
+find / -type d -name ".git" 2>/dev/null | while read -r dir; do
+    size=$(du -sm "$dir" 2>/dev/null | cut -f1)
+    if [ "$size" -gt 50 ]; then
+        echo "Répertoire trop gros détecté : $dir (${size} Mo)"
+        # repertoire parent du .git pour repack dans un (subshell)
+        repo_dir=$(dirname "$git_dir")
+        echo "Nettoyage du dépôt : $repo_dir"
+        (cd "$repo_dir" && git repack -a -d -f --depth=250 --window=250)
+    fi
+done
+```
 
 ### Ecraser un fichier énorme sur lequel on n'a pas les droits
 
