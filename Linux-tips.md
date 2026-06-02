@@ -2,6 +2,8 @@
 
 `ncdu` petit utilitaire bien pratique pour visualiser la taille de chaque répertoire et naviguer
 
+`df -h` pour lister les répertoires et leur taille
+
 ## docker container logs
 
 Vérifier la taille des logs par containers... on a des id de containers, voir [ici](https://github.com/pifou25/docker-jeedom/wiki/Cheat-Code#docker) pour récupérer leur nom:
