@@ -2,7 +2,7 @@
 
 `ncdu` petit utilitaire bien pratique pour visualiser la taille de chaque répertoire et naviguer
 
-`df -h` pour lister les répertoires et leur taille
+`du -h -d 1 2>/dev/null` pour lister les répertoires et leur taille (et ignorer les erreurs de type access denied)
 
 ## docker container logs
 
