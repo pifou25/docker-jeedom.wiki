@@ -52,3 +52,13 @@ done
 ### Ecraser un fichier énorme sur lequel on n'a pas les droits
 
 `echo "" | sudo tee /path/to/the/file`
+
+### Supprimer les fichiers plus vieux que 30 jours
+Utile pour purger les logs par exemple:
+
+`find /path/to/directory -type f -mtime +30 -exec rm -f {} \;`
+
+* /path/to/directory ==	The directory where the search begins. Replace this with the actual path.
+* -type f == Searches only for files (ignores directories).
+* -mtime +30 == Finds files modified more than 30 days ago.
+* -exec rm -f {} \; == Deletes each file found (rm -f forces deletion).
