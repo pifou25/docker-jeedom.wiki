@@ -62,3 +62,19 @@ Utile pour purger les logs par exemple:
 * -type f == Searches only for files (ignores directories).
 * -mtime +30 == Finds files modified more than 30 days ago.
 * -exec rm -f {} \; == Deletes each file found (rm -f forces deletion).
+
+# mount USB device
+
+https://linuxconfig.org/howto-mount-usb-drive-in-linux
+liste des périphériques: `sudo fdisk -l`
+
+liste les partitions et leur UUID: `sudo blkid -c /dev/null`
+lsusb ou lsblk pour lister les devices USB ou les 'blocks' (partitions logiques) et leur point de montage.
+
+## permanent mount: declare into /etc/fstab
+```
+# champs séparés par des espaces:
+# <filesystem>   <mnt path>   <type ntfs|ext4|...>  <options>       <dump>  <pass>
+UUID=b476f674-33ae-4b60-8997-3b524c2b33f8 /media/usb1 ext4 rw,user,noexec,nofail,auto 0 0
+UUID=5ED4B67ED4B6584B /media/samba ntfs rw,user,noexec,nofail,auto,uid=1000,gid=1000,umask=022 0 0
+```
