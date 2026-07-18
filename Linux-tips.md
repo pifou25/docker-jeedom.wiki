@@ -69,9 +69,11 @@ https://linuxconfig.org/howto-mount-usb-drive-in-linux
 liste des périphériques: `sudo fdisk -l`
 
 liste les partitions et leur UUID: `sudo blkid -c /dev/null`
+
 lsusb ou lsblk pour lister les devices USB ou les 'blocks' (partitions logiques) et leur point de montage.
 
 ## permanent mount: declare into /etc/fstab
+Créer le répertoire avant, définir le 'montage' dans /etc/fstab, puis `sudo mount`
 ```
 # champs séparés par des espaces:
 # <filesystem>   <mnt path>   <type ntfs|ext4|...>  <options>       <dump>  <pass>
