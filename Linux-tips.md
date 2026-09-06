@@ -80,3 +80,9 @@ Créer le répertoire avant, définir le 'montage' dans /etc/fstab, puis `sudo m
 UUID=b476f674-33ae-4b60-8997-3b524c2b33f8 /media/usb1 ext4 rw,user,noexec,nofail,auto 0 0
 UUID=5ED4B67ED4B6584B /media/samba ntfs rw,user,noexec,nofail,auto,uid=1000,gid=1000,umask=022 0 0
 ```
+
+## rsync
+https://blog.stephane-robert.info/docs/admin-serveurs/linux/reseau/rsync/#_top
+
+Exemple d'utilisation:
+`rsync -a -z --progress /local/source 192.168.1.25:/distant/destination`
