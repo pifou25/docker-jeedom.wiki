@@ -34,6 +34,10 @@ Installer les dépendances PHP - Composer dans notre répertoire courant, sans a
 docker run --rm -v $PWD:/app composer install
 ```
 
+# Docker + Composer
+Je n'ai pas installé php + composer en local mais je souhaite regénérer les dépendances via `composer update`: cd dans le répertoire contenant composer.json puis:
+
+`docker run -it --rm -v "$PWD:/app" composer udate`
 
 # SQL
 
