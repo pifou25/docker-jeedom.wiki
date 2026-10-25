@@ -12,14 +12,6 @@ Ceci build et démarre plusieurs containers qui ont pour nom: jeedom, db, schedu
 
 Lorsque l'installation est terminée, se connecter à Jeedom (admin / admin, modifier le mot de passe à la 1ère connexion, puis ensuite, se connecter également au market Jeedom, pour enfin accéder au Dashboard).
 
-## Play-With-Docker
-
-un mode 'try-it-online' avec le site https://labs.play-with-docker.com/ : ajouter une instance, et lancer les 2 commandes suivantes:
-```
-wget https://raw.githubusercontent.com/pifou25/docker-jeedom/master/docker-compose.yml
-docker compose up -d
-```
-
 ## Inpsecter un container
 
 `docker inspect {{contaier name}}` 
