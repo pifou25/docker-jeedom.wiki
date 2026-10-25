@@ -1,3 +1,9 @@
+# Etapes du build
+
+* `Dockerfile.source` génère des images intermédiaires avec le code PHP + les dépendances Composer dans ghcr.io: *ghcr.io/pifou25/jeedom:source-8.2-integration*
+* `Dockerfile` génère les images simples `http` dans DB
+* `Dockerfile.full`génère les images AIO Standalone avec Supervisor et tous les services.
+
 # Branches du dépot
 
 ## Master
